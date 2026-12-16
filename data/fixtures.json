@@ -1,0 +1,12 @@
+{
+  "source": "football-data.org",
+  "updatedAt": null,
+  "leagues": {
+    "PL": "英超",
+    "PD": "西甲",
+    "BL1": "德甲",
+    "SA": "意甲",
+    "FL1": "法甲"
+  },
+  "matches": []
+}
