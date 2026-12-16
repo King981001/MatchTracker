@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101827"><meta name="description" content="Track football predictions and review your accuracy.">
+<title>MatchTracker — 足球赛事预测记录</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="#"><span>⚽</span> MatchTracker</a><div class="actions"><button id="exportBtn" class="quiet">导出数据</button><label class="quiet file-label">导入数据<input id="importFile" type="file" accept="application/json"></label></div></header>
+<main class="shell">
+<section class="hero"><div><p class="eyebrow">YOUR FOOTBALL PICK JOURNAL</p><h1>每一场预测，<em>都有迹可循。</em></h1><p class="muted">记录赛前判断，赛后核对结果，用真实记录复盘自己的预测表现。</p></div><div class="ball">⚽</div></section>
+<section class="stats"><article><span>总场次</span><b id="totalStat">0</b><small>已记录比赛</small></article><article><span>已完赛</span><b id="settledStat">0</b><small>已录入最终比分</small></article><article><span>胜平负命中率</span><b id="resultRate">—</b><small id="resultDetail">暂无已结算预测</small></article><article><span>大小球命中率</span><b id="goalsRate">—</b><small id="goalsDetail">暂无已结算预测</small></article></section>
+<section class="layout">
+<section class="panel"><div class="heading"><div><p class="eyebrow">NEW ENTRY</p><h2>记录一场比赛</h2></div><span class="plus">＋</span></div>
+<form id="matchForm">
+<label>赛事 / 联赛<input name="competition" placeholder="例如：英超" maxlength="60"></label>
+<div class="two"><label>主队<input name="home" placeholder="主队名称" required maxlength="60"></label><label>客队<input name="away" placeholder="客队名称" required maxlength="60"></label></div>
+<label>比赛日期<input name="date" type="datetime-local"></label>
+<div class="two"><label>胜平负预测<select name="outcome"><option value="">暂不预测</option><option value="H">主胜</option><option value="D">平局</option><option value="A">客胜</option></select></label><label>大小 2.5 球<select name="goals"><option value="">暂不预测</option><option value="over">大于 2.5 球</option><option value="under">小于 2.5 球</option></select></label></div>
+<label>备注<textarea name="notes" rows="2" placeholder="记录你的分析依据（选填）" maxlength="500"></textarea></label><button class="primary submit" type="submit">＋ 保存比赛</button>
+</form></section>
+<section class="panel"><div class="heading"><div><p class="eyebrow">MATCH LOG</p><h2>比赛记录</h2></div><select id="filterSelect" aria-label="筛选比赛"><option value="all">全部比赛</option><option value="pending">待结算</option><option value="settled">已完赛</option></select></div>
+<div id="matchList" class="match-list"></div><div id="emptyState" class="empty"><span>📋</span><b>还没有比赛记录</b><p>添加第一场比赛，开始建立你的预测档案。</p></div></section>
+</section><p class="footnote">个人记录与复盘工具。预测统计仅反映已录入的数据，不代表未来结果。</p></main>
+<template id="matchTemplate"><article class="match"><div class="matchtop"><span class="competition"></span><time class="date"></time></div><div class="teams"><b class="home"></b><strong class="score">VS</strong><b class="away"></b></div><div class="tags"></div><div class="matchbottom"><span class="status"></span><div><button class="edit">录入比分</button><button class="delete">删除</button></div></div><p class="notes"></p><form class="scoreform hidden"><label>主队<input class="hs" type="number" min="0" max="99" required></label><span>—</span><label>客队<input class="as" type="number" min="0" max="99" required></label><button class="primary" type="submit">保存赛果</button><button class="cancel" type="button">取消</button></form></article></template>
+<script src="app.js"></script></body></html>
