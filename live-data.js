@@ -16,7 +16,7 @@ const dateLabel = s => { const d = new Date(s); return isNaN(d) ? "时间待定"
 function poisson(k,lambda){let p=Math.exp(-lambda);for(let i=1;i<=k;i++)p*=lambda/i;return p}
 function analyse(match){
  const history=(dataset?.matches||[]).filter(f=>finished(f)&&f.id!==match.id);
- const teamStats=name=>{const games=history.filter(f=>f.home===name||f.away===name).sort((a,b)=>new Date(b.utcDate)-new Date(a.utcDate)).slice(0,8);if(!games.length)return null;let gf=0,ga=0;games.forEach(g=>{const home=g.home===name;gf+=home?g.homeScore:g.awayScore;ga+=home?g.awayScore:g.homeScore});return{gf:gf/games.length,ga:ga/games.length,n:games.length}};
+ const teamStats=name=>{const games=history.filter(f=>f.home===name||f.away===name).sort((a,b)=>new Date(b.utcDate)-new Date(a.utcDate)).slice(0,5);if(!games.length)return null;let gf=0,ga=0;games.forEach(g=>{const home=g.home===name;gf+=home?g.homeScore:g.awayScore;ga+=home?g.awayScore:g.homeScore});return{gf:gf/games.length,ga:ga/games.length,n:games.length}};
  const h=teamStats(match.home),a=teamStats(match.away);
  const leagueAvg=1.35;
  const lh=Math.max(.25,Math.min(3.5,(((h?.gf??leagueAvg)+(a?.ga??leagueAvg))/2)*1.07));
@@ -42,7 +42,7 @@ function render(){
 }
 async function load(){
  $("#dataUpdated").textContent="正在加载…";
- try{const response=await fetch("data/fixtures.json?ts="+Date.now(),{cache:"no-store"});if(!response.ok)throw Error("HTTP "+response.status);dataset=await response.json();$("#dataUpdated").textContent=dataset.updatedAt?"数据更新时间："+new Date(dataset.updatedAt).toLocaleString("zh-CN"):"等待首次同步";$("#apiNotice").textContent="数据来源："+dataset.source+"。预测使用双方近期已完赛记录进行简单统计估算；样本不足时会使用联赛平均值。";render()}
+ try{const response=await fetch("data/fixtures.json?ts="+Date.now(),{cache:"no-store"});if(!response.ok)throw Error("HTTP "+response.status);dataset=await response.json();$("#dataUpdated").textContent=dataset.updatedAt?"数据更新时间："+new Date(dataset.updatedAt).toLocaleString("zh-CN"):"等待首次同步";$("#apiNotice").textContent="数据来源："+dataset.source+"。每周更新一次：展示未来7天赛程，并用双方最近5场完赛记录估算；不含实时球员伤停或个人表现数据。样本不足时会使用联赛平均值。";render()}
  catch(e){$("#dataUpdated").textContent="暂时无法读取赛程数据";$("#apiNotice").textContent="数据文件尚未生成或网站尚未更新。请检查 GitHub Actions 是否成功运行。";$("#fixtureEmpty").classList.remove("hidden")}
 }
 $("#refreshData").onclick=load;$("#leagueFilter").onchange=render;$("#matchFilter").onchange=render;load();
