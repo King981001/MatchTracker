@@ -15,7 +15,7 @@ No dependencies or build tools are required. Clone/download this repository and 
 To publish with GitHub Pages: repository **Settings → Pages → Deploy from a branch → main → /(root)**.
 
 ## Data and limitations
-Fixtures, predictions, and scores are entered manually. This version does not fetch live fixtures, odds, or results. Records are saved in the current browser using localStorage; they do not automatically sync between devices. Export backups regularly.
+Fixtures and recent results are fetched from football-data.org by a scheduled GitHub Actions workflow. The workflow refreshes the public JSON dataset every six hours. Add a repository Actions secret named `FOOTBALL_DATA_TOKEN` before the first run. The free API plan has request limits and competition/season restrictions; check your account access. Predictions are calculated locally from the most recent available team results and are estimates, not guaranteed outcomes. Personal notes and manually created records are saved in the current browser using localStorage; they do not automatically sync between devices. Export backups regularly.
 
 This is a personal record and analysis tool, not betting advice. Accuracy statistics only describe saved predictions and do not guarantee future outcomes.
 
