@@ -1,9 +1,9 @@
 {
   "source": "football-data.org",
-  "updatedAt": "2026-12-16T10:02:51.816720+00:00",
+  "updatedAt": "2026-12-21T09:54:35.117702+00:00",
   "range": {
-    "historyFrom": "2026-11-01",
-    "fixturesTo": "2026-12-23"
+    "historyFrom": "2026-11-06",
+    "fixturesTo": "2026-12-28"
   },
   "refreshPolicy": "weekly",
   "leagues": {
@@ -14,303 +14,51 @@
     "FL1": "法甲"
   },
   "teamForm": {
-    "Hull City AFC": [
+    "RC Deportivo La Coruña": [
       {
-        "date": "2026-12-14T20:00:00Z",
-        "opponent": "Tottenham Hotspur FC",
-        "goalsFor": 2,
-        "goalsAgainst": 0,
-        "result": "W"
-      },
-      {
-        "date": "2026-12-05T15:00:00Z",
-        "opponent": "AFC Bournemouth",
-        "goalsFor": 2,
-        "goalsAgainst": 0,
-        "result": "W"
-      },
-      {
-        "date": "2026-12-02T19:30:00Z",
-        "opponent": "Nottingham Forest FC",
-        "goalsFor": 1,
-        "goalsAgainst": 1,
-        "result": "D"
-      },
-      {
-        "date": "2026-11-29T14:05:00Z",
-        "opponent": "Crystal Palace FC",
-        "goalsFor": 3,
-        "goalsAgainst": 2,
-        "result": "W"
-      },
-      {
-        "date": "2026-11-22T14:00:00Z",
-        "opponent": "Brighton & Hove Albion FC",
-        "goalsFor": 2,
-        "goalsAgainst": 0,
-        "result": "W"
-      }
-    ],
-    "Tottenham Hotspur FC": [
-      {
-        "date": "2026-12-14T20:00:00Z",
-        "opponent": "Hull City AFC",
+        "date": "2026-12-20T20:00:00Z",
+        "opponent": "Real Madrid CF",
         "goalsFor": 0,
-        "goalsAgainst": 2,
+        "goalsAgainst": 3,
         "result": "L"
       },
       {
-        "date": "2026-12-06T16:30:00Z",
-        "opponent": "Arsenal FC",
-        "goalsFor": 1,
-        "goalsAgainst": 1,
-        "result": "D"
-      },
-      {
-        "date": "2026-12-03T20:00:00Z",
-        "opponent": "Fulham FC",
-        "goalsFor": 1,
-        "goalsAgainst": 1,
-        "result": "D"
-      },
-      {
-        "date": "2026-11-29T14:05:00Z",
-        "opponent": "Sunderland AFC",
-        "goalsFor": 2,
-        "goalsAgainst": 0,
-        "result": "W"
-      },
-      {
-        "date": "2026-11-21T15:00:00Z",
-        "opponent": "Ipswich Town FC",
-        "goalsFor": 2,
-        "goalsAgainst": 0,
-        "result": "W"
-      }
-    ],
-    "RCD Espanyol de Barcelona": [
-      {
-        "date": "2026-12-14T20:00:00Z",
-        "opponent": "RC Celta de Vigo",
-        "goalsFor": 1,
-        "goalsAgainst": 1,
-        "result": "D"
-      },
-      {
-        "date": "2026-12-04T20:00:00Z",
-        "opponent": "Deportivo Alavés",
-        "goalsFor": 2,
-        "goalsAgainst": 2,
-        "result": "D"
-      },
-      {
-        "date": "2026-11-30T20:00:00Z",
-        "opponent": "Getafe CF",
-        "goalsFor": 0,
-        "goalsAgainst": 0,
-        "result": "D"
-      },
-      {
-        "date": "2026-11-20T20:00:00Z",
+        "date": "2026-12-13T15:15:00Z",
         "opponent": "Athletic Club",
         "goalsFor": 1,
-        "goalsAgainst": 0,
-        "result": "W"
-      },
-      {
-        "date": "2026-11-07T15:15:00Z",
-        "opponent": "RC Deportivo La Coruña",
-        "goalsFor": 0,
-        "goalsAgainst": 0,
-        "result": "D"
-      }
-    ],
-    "RC Celta de Vigo": [
-      {
-        "date": "2026-12-14T20:00:00Z",
-        "opponent": "RCD Espanyol de Barcelona",
-        "goalsFor": 1,
         "goalsAgainst": 1,
         "result": "D"
       },
       {
-        "date": "2026-12-05T20:00:00Z",
+        "date": "2026-12-05T13:00:00Z",
+        "opponent": "Real Racing Club de Santander",
+        "goalsFor": 2,
+        "goalsAgainst": 1,
+        "result": "W"
+      },
+      {
+        "date": "2026-11-29T15:15:00Z",
         "opponent": "FC Barcelona",
         "goalsFor": 1,
-        "goalsAgainst": 4,
+        "goalsAgainst": 5,
         "result": "L"
       },
       {
-        "date": "2026-11-29T17:30:00Z",
-        "opponent": "Villarreal CF",
+        "date": "2026-11-21T13:00:00Z",
+        "opponent": "Deportivo Alavés",
         "goalsFor": 1,
-        "goalsAgainst": 2,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-21T20:00:00Z",
-        "opponent": "Real Madrid CF",
-        "goalsFor": 1,
-        "goalsAgainst": 2,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-08T17:30:00Z",
-        "opponent": "Levante UD",
-        "goalsFor": 0,
-        "goalsAgainst": 0,
-        "result": "D"
-      }
-    ],
-    "Juventus FC": [
-      {
-        "date": "2026-12-14T19:45:00Z",
-        "opponent": "AC Monza",
-        "goalsFor": 1,
-        "goalsAgainst": 2,
-        "result": "L"
-      },
-      {
-        "date": "2026-12-06T17:00:00Z",
-        "opponent": "Udinese Calcio",
-        "goalsFor": 4,
-        "goalsAgainst": 0,
-        "result": "W"
-      },
-      {
-        "date": "2026-11-29T19:45:00Z",
-        "opponent": "Como 1907",
-        "goalsFor": 0,
         "goalsAgainst": 3,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-22T11:30:00Z",
-        "opponent": "Venezia FC",
-        "goalsFor": 4,
-        "goalsAgainst": 0,
-        "result": "W"
-      },
-      {
-        "date": "2026-11-08T19:45:00Z",
-        "opponent": "ACF Fiorentina",
-        "goalsFor": 2,
-        "goalsAgainst": 2,
-        "result": "D"
-      }
-    ],
-    "AC Monza": [
-      {
-        "date": "2026-12-14T19:45:00Z",
-        "opponent": "Juventus FC",
-        "goalsFor": 2,
-        "goalsAgainst": 1,
-        "result": "W"
-      },
-      {
-        "date": "2026-12-05T14:00:00Z",
-        "opponent": "Como 1907",
-        "goalsFor": 2,
-        "goalsAgainst": 0,
-        "result": "W"
-      },
-      {
-        "date": "2026-11-29T17:00:00Z",
-        "opponent": "AS Roma",
-        "goalsFor": 0,
-        "goalsAgainst": 4,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-23T19:45:00Z",
-        "opponent": "ACF Fiorentina",
-        "goalsFor": 3,
-        "goalsAgainst": 0,
-        "result": "W"
-      },
-      {
-        "date": "2026-11-08T14:00:00Z",
-        "opponent": "Atalanta BC",
-        "goalsFor": 0,
-        "goalsAgainst": 1,
-        "result": "L"
-      }
-    ],
-    "Atalanta BC": [
-      {
-        "date": "2026-12-14T17:30:00Z",
-        "opponent": "Genoa CFC",
-        "goalsFor": 3,
-        "goalsAgainst": 0,
-        "result": "W"
-      },
-      {
-        "date": "2026-12-06T14:00:00Z",
-        "opponent": "SS Lazio",
-        "goalsFor": 2,
-        "goalsAgainst": 2,
-        "result": "D"
-      },
-      {
-        "date": "2026-11-30T17:30:00Z",
-        "opponent": "US Lecce",
-        "goalsFor": 2,
-        "goalsAgainst": 1,
-        "result": "W"
-      },
-      {
-        "date": "2026-11-22T19:45:00Z",
-        "opponent": "FC Internazionale Milano",
-        "goalsFor": 4,
-        "goalsAgainst": 4,
-        "result": "D"
-      },
-      {
-        "date": "2026-11-08T14:00:00Z",
-        "opponent": "AC Monza",
-        "goalsFor": 1,
-        "goalsAgainst": 0,
-        "result": "W"
-      }
-    ],
-    "Genoa CFC": [
-      {
-        "date": "2026-12-14T17:30:00Z",
-        "opponent": "Atalanta BC",
-        "goalsFor": 0,
-        "goalsAgainst": 3,
-        "result": "L"
-      },
-      {
-        "date": "2026-12-06T11:30:00Z",
-        "opponent": "Torino FC",
-        "goalsFor": 2,
-        "goalsAgainst": 2,
-        "result": "D"
-      },
-      {
-        "date": "2026-11-28T19:45:00Z",
-        "opponent": "FC Internazionale Milano",
-        "goalsFor": 0,
-        "goalsAgainst": 4,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-22T14:00:00Z",
-        "opponent": "US Sassuolo Calcio",
-        "goalsFor": 2,
-        "goalsAgainst": 0,
-        "result": "W"
-      },
-      {
-        "date": "2026-11-08T14:00:00Z",
-        "opponent": "AC Milan",
-        "goalsFor": 1,
-        "goalsAgainst": 2,
         "result": "L"
       }
     ],
     "Real Madrid CF": [
+      {
+        "date": "2026-12-20T20:00:00Z",
+        "opponent": "RC Deportivo La Coruña",
+        "goalsFor": 3,
+        "goalsAgainst": 0,
+        "result": "W"
+      },
       {
         "date": "2026-12-13T20:00:00Z",
         "opponent": "CA Osasuna",
@@ -338,53 +86,53 @@
         "goalsFor": 1,
         "goalsAgainst": 2,
         "result": "L"
-      },
-      {
-        "date": "2026-11-21T20:00:00Z",
-        "opponent": "RC Celta de Vigo",
-        "goalsFor": 2,
-        "goalsAgainst": 1,
-        "result": "W"
       }
     ],
-    "CA Osasuna": [
+    "Atalanta BC": [
       {
-        "date": "2026-12-13T20:00:00Z",
-        "opponent": "Real Madrid CF",
-        "goalsFor": 0,
-        "goalsAgainst": 5,
-        "result": "L"
-      },
-      {
-        "date": "2026-12-06T13:00:00Z",
-        "opponent": "Elche CF",
+        "date": "2026-12-20T19:45:00Z",
+        "opponent": "SSC Napoli",
         "goalsFor": 2,
-        "goalsAgainst": 0,
-        "result": "W"
-      },
-      {
-        "date": "2026-11-29T13:00:00Z",
-        "opponent": "Valencia CF",
-        "goalsFor": 1,
-        "goalsAgainst": 1,
+        "goalsAgainst": 2,
         "result": "D"
       },
       {
-        "date": "2026-11-22T17:30:00Z",
-        "opponent": "Málaga CF",
-        "goalsFor": 1,
+        "date": "2026-12-14T17:30:00Z",
+        "opponent": "Genoa CFC",
+        "goalsFor": 3,
         "goalsAgainst": 0,
         "result": "W"
       },
       {
-        "date": "2026-11-07T17:30:00Z",
-        "opponent": "Athletic Club",
-        "goalsFor": 1,
+        "date": "2026-12-06T14:00:00Z",
+        "opponent": "SS Lazio",
+        "goalsFor": 2,
+        "goalsAgainst": 2,
+        "result": "D"
+      },
+      {
+        "date": "2026-11-30T17:30:00Z",
+        "opponent": "US Lecce",
+        "goalsFor": 2,
         "goalsAgainst": 1,
+        "result": "W"
+      },
+      {
+        "date": "2026-11-22T19:45:00Z",
+        "opponent": "FC Internazionale Milano",
+        "goalsFor": 4,
+        "goalsAgainst": 4,
         "result": "D"
       }
     ],
     "SSC Napoli": [
+      {
+        "date": "2026-12-20T19:45:00Z",
+        "opponent": "Atalanta BC",
+        "goalsFor": 2,
+        "goalsAgainst": 2,
+        "result": "D"
+      },
       {
         "date": "2026-12-13T19:45:00Z",
         "opponent": "AC Milan",
@@ -412,16 +160,1496 @@
         "goalsFor": 1,
         "goalsAgainst": 0,
         "result": "W"
+      }
+    ],
+    "FC Schalke 04": [
+      {
+        "date": "2026-12-20T18:30:00Z",
+        "opponent": "Borussia Mönchengladbach",
+        "goalsFor": 2,
+        "goalsAgainst": 1,
+        "result": "W"
       },
       {
-        "date": "2026-11-08T11:30:00Z",
-        "opponent": "SS Lazio",
+        "date": "2026-12-11T19:30:00Z",
+        "opponent": "Hamburger SV",
+        "goalsFor": 3,
+        "goalsAgainst": 1,
+        "result": "W"
+      },
+      {
+        "date": "2026-12-06T14:30:00Z",
+        "opponent": "Borussia Dortmund",
+        "goalsFor": 0,
+        "goalsAgainst": 1,
+        "result": "L"
+      },
+      {
+        "date": "2026-11-28T14:30:00Z",
+        "opponent": "SC Paderborn 07",
+        "goalsFor": 1,
+        "goalsAgainst": 8,
+        "result": "L"
+      },
+      {
+        "date": "2026-11-21T17:30:00Z",
+        "opponent": "VfB Stuttgart",
+        "goalsFor": 0,
+        "goalsAgainst": 0,
+        "result": "D"
+      }
+    ],
+    "Borussia Mönchengladbach": [
+      {
+        "date": "2026-12-20T18:30:00Z",
+        "opponent": "FC Schalke 04",
+        "goalsFor": 1,
+        "goalsAgainst": 2,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-12T17:30:00Z",
+        "opponent": "Eintracht Frankfurt",
+        "goalsFor": 2,
+        "goalsAgainst": 2,
+        "result": "D"
+      },
+      {
+        "date": "2026-12-05T14:30:00Z",
+        "opponent": "Bayer 04 Leverkusen",
+        "goalsFor": 1,
+        "goalsAgainst": 3,
+        "result": "L"
+      },
+      {
+        "date": "2026-11-27T19:30:00Z",
+        "opponent": "SV Werder Bremen",
+        "goalsFor": 3,
+        "goalsAgainst": 3,
+        "result": "D"
+      },
+      {
+        "date": "2026-11-21T14:30:00Z",
+        "opponent": "Borussia Dortmund",
+        "goalsFor": 0,
+        "goalsAgainst": 1,
+        "result": "L"
+      }
+    ],
+    "Getafe CF": [
+      {
+        "date": "2026-12-20T17:30:00Z",
+        "opponent": "Levante UD",
+        "goalsFor": 1,
+        "goalsAgainst": 0,
+        "result": "W"
+      },
+      {
+        "date": "2026-12-13T17:30:00Z",
+        "opponent": "Real Sociedad de Fútbol",
+        "goalsFor": 0,
+        "goalsAgainst": 2,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-06T17:30:00Z",
+        "opponent": "Valencia CF",
+        "goalsFor": 0,
+        "goalsAgainst": 3,
+        "result": "L"
+      },
+      {
+        "date": "2026-11-30T20:00:00Z",
+        "opponent": "RCD Espanyol de Barcelona",
+        "goalsFor": 0,
+        "goalsAgainst": 0,
+        "result": "D"
+      },
+      {
+        "date": "2026-11-22T20:00:00Z",
+        "opponent": "Club Atlético de Madrid",
+        "goalsFor": 0,
+        "goalsAgainst": 3,
+        "result": "L"
+      }
+    ],
+    "Levante UD": [
+      {
+        "date": "2026-12-20T17:30:00Z",
+        "opponent": "Getafe CF",
+        "goalsFor": 0,
+        "goalsAgainst": 1,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-12T13:00:00Z",
+        "opponent": "Deportivo Alavés",
+        "goalsFor": 3,
+        "goalsAgainst": 3,
+        "result": "D"
+      },
+      {
+        "date": "2026-12-05T15:15:00Z",
+        "opponent": "Rayo Vallecano de Madrid",
+        "goalsFor": 1,
+        "goalsAgainst": 2,
+        "result": "L"
+      },
+      {
+        "date": "2026-11-27T20:00:00Z",
+        "opponent": "Real Racing Club de Santander",
+        "goalsFor": 1,
+        "goalsAgainst": 3,
+        "result": "L"
+      },
+      {
+        "date": "2026-11-23T20:00:00Z",
+        "opponent": "Elche CF",
         "goalsFor": 1,
         "goalsAgainst": 1,
         "result": "D"
       }
     ],
+    "Deportivo Alavés": [
+      {
+        "date": "2026-12-20T17:30:00Z",
+        "opponent": "Elche CF",
+        "goalsFor": 2,
+        "goalsAgainst": 0,
+        "result": "W"
+      },
+      {
+        "date": "2026-12-12T13:00:00Z",
+        "opponent": "Levante UD",
+        "goalsFor": 3,
+        "goalsAgainst": 3,
+        "result": "D"
+      },
+      {
+        "date": "2026-12-04T20:00:00Z",
+        "opponent": "RCD Espanyol de Barcelona",
+        "goalsFor": 2,
+        "goalsAgainst": 2,
+        "result": "D"
+      },
+      {
+        "date": "2026-11-28T20:00:00Z",
+        "opponent": "Real Madrid CF",
+        "goalsFor": 2,
+        "goalsAgainst": 1,
+        "result": "W"
+      },
+      {
+        "date": "2026-11-21T13:00:00Z",
+        "opponent": "RC Deportivo La Coruña",
+        "goalsFor": 3,
+        "goalsAgainst": 1,
+        "result": "W"
+      }
+    ],
+    "Elche CF": [
+      {
+        "date": "2026-12-20T17:30:00Z",
+        "opponent": "Deportivo Alavés",
+        "goalsFor": 0,
+        "goalsAgainst": 2,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-11T20:00:00Z",
+        "opponent": "Sevilla FC",
+        "goalsFor": 0,
+        "goalsAgainst": 0,
+        "result": "D"
+      },
+      {
+        "date": "2026-12-06T13:00:00Z",
+        "opponent": "CA Osasuna",
+        "goalsFor": 0,
+        "goalsAgainst": 2,
+        "result": "L"
+      },
+      {
+        "date": "2026-11-28T17:30:00Z",
+        "opponent": "Club Atlético de Madrid",
+        "goalsFor": 2,
+        "goalsAgainst": 3,
+        "result": "L"
+      },
+      {
+        "date": "2026-11-23T20:00:00Z",
+        "opponent": "Levante UD",
+        "goalsFor": 1,
+        "goalsAgainst": 1,
+        "result": "D"
+      }
+    ],
+    "Genoa CFC": [
+      {
+        "date": "2026-12-20T17:00:00Z",
+        "opponent": "Udinese Calcio",
+        "goalsFor": 0,
+        "goalsAgainst": 2,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-14T17:30:00Z",
+        "opponent": "Atalanta BC",
+        "goalsFor": 0,
+        "goalsAgainst": 3,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-06T11:30:00Z",
+        "opponent": "Torino FC",
+        "goalsFor": 2,
+        "goalsAgainst": 2,
+        "result": "D"
+      },
+      {
+        "date": "2026-11-28T19:45:00Z",
+        "opponent": "FC Internazionale Milano",
+        "goalsFor": 0,
+        "goalsAgainst": 4,
+        "result": "L"
+      },
+      {
+        "date": "2026-11-22T14:00:00Z",
+        "opponent": "US Sassuolo Calcio",
+        "goalsFor": 2,
+        "goalsAgainst": 0,
+        "result": "W"
+      }
+    ],
+    "Udinese Calcio": [
+      {
+        "date": "2026-12-20T17:00:00Z",
+        "opponent": "Genoa CFC",
+        "goalsFor": 2,
+        "goalsAgainst": 0,
+        "result": "W"
+      },
+      {
+        "date": "2026-12-11T19:45:00Z",
+        "opponent": "Frosinone Calcio",
+        "goalsFor": 2,
+        "goalsAgainst": 3,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-06T17:00:00Z",
+        "opponent": "Juventus FC",
+        "goalsFor": 0,
+        "goalsAgainst": 4,
+        "result": "L"
+      },
+      {
+        "date": "2026-11-29T11:30:00Z",
+        "opponent": "ACF Fiorentina",
+        "goalsFor": 1,
+        "goalsAgainst": 0,
+        "result": "W"
+      },
+      {
+        "date": "2026-11-22T14:00:00Z",
+        "opponent": "Bologna FC 1909",
+        "goalsFor": 1,
+        "goalsAgainst": 1,
+        "result": "D"
+      }
+    ],
+    "Arsenal FC": [
+      {
+        "date": "2026-12-20T16:30:00Z",
+        "opponent": "Manchester United FC",
+        "goalsFor": 3,
+        "goalsAgainst": 2,
+        "result": "W"
+      },
+      {
+        "date": "2026-12-13T14:00:00Z",
+        "opponent": "AFC Bournemouth",
+        "goalsFor": 4,
+        "goalsAgainst": 1,
+        "result": "W"
+      },
+      {
+        "date": "2026-12-06T16:30:00Z",
+        "opponent": "Tottenham Hotspur FC",
+        "goalsFor": 1,
+        "goalsAgainst": 1,
+        "result": "D"
+      },
+      {
+        "date": "2026-12-02T20:15:00Z",
+        "opponent": "Brentford FC",
+        "goalsFor": 1,
+        "goalsAgainst": 1,
+        "result": "D"
+      },
+      {
+        "date": "2026-11-29T16:30:00Z",
+        "opponent": "Manchester City FC",
+        "goalsFor": 2,
+        "goalsAgainst": 2,
+        "result": "D"
+      }
+    ],
+    "Manchester United FC": [
+      {
+        "date": "2026-12-20T16:30:00Z",
+        "opponent": "Arsenal FC",
+        "goalsFor": 2,
+        "goalsAgainst": 3,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-13T19:00:00Z",
+        "opponent": "Crystal Palace FC",
+        "goalsFor": 1,
+        "goalsAgainst": 2,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-05T16:35:00Z",
+        "opponent": "Coventry City FC",
+        "goalsFor": 3,
+        "goalsAgainst": 1,
+        "result": "W"
+      },
+      {
+        "date": "2026-12-02T20:15:00Z",
+        "opponent": "Newcastle United FC",
+        "goalsFor": 1,
+        "goalsAgainst": 2,
+        "result": "L"
+      },
+      {
+        "date": "2026-11-28T15:00:00Z",
+        "opponent": "Brentford FC",
+        "goalsFor": 0,
+        "goalsAgainst": 4,
+        "result": "L"
+      }
+    ],
+    "1. FC Union Berlin": [
+      {
+        "date": "2026-12-20T16:30:00Z",
+        "opponent": "TSG 1899 Hoffenheim",
+        "goalsFor": 1,
+        "goalsAgainst": 5,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-12T14:30:00Z",
+        "opponent": "VfB Stuttgart",
+        "goalsFor": 1,
+        "goalsAgainst": 2,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-05T14:30:00Z",
+        "opponent": "Hamburger SV",
+        "goalsFor": 1,
+        "goalsAgainst": 2,
+        "result": "L"
+      },
+      {
+        "date": "2026-11-28T14:30:00Z",
+        "opponent": "1. FSV Mainz 05",
+        "goalsFor": 1,
+        "goalsAgainst": 2,
+        "result": "L"
+      },
+      {
+        "date": "2026-11-21T14:30:00Z",
+        "opponent": "RB Leipzig",
+        "goalsFor": 1,
+        "goalsAgainst": 5,
+        "result": "L"
+      }
+    ],
+    "TSG 1899 Hoffenheim": [
+      {
+        "date": "2026-12-20T16:30:00Z",
+        "opponent": "1. FC Union Berlin",
+        "goalsFor": 5,
+        "goalsAgainst": 1,
+        "result": "W"
+      },
+      {
+        "date": "2026-12-13T16:30:00Z",
+        "opponent": "FC Bayern München",
+        "goalsFor": 3,
+        "goalsAgainst": 1,
+        "result": "W"
+      },
+      {
+        "date": "2026-12-05T14:30:00Z",
+        "opponent": "SC Freiburg",
+        "goalsFor": 1,
+        "goalsAgainst": 1,
+        "result": "D"
+      },
+      {
+        "date": "2026-11-29T16:30:00Z",
+        "opponent": "FC Augsburg",
+        "goalsFor": 0,
+        "goalsAgainst": 4,
+        "result": "L"
+      },
+      {
+        "date": "2026-11-21T14:30:00Z",
+        "opponent": "Eintracht Frankfurt",
+        "goalsFor": 0,
+        "goalsAgainst": 1,
+        "result": "L"
+      }
+    ],
+    "RC Celta de Vigo": [
+      {
+        "date": "2026-12-20T15:15:00Z",
+        "opponent": "Club Atlético de Madrid",
+        "goalsFor": 0,
+        "goalsAgainst": 2,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-14T20:00:00Z",
+        "opponent": "RCD Espanyol de Barcelona",
+        "goalsFor": 1,
+        "goalsAgainst": 1,
+        "result": "D"
+      },
+      {
+        "date": "2026-12-05T20:00:00Z",
+        "opponent": "FC Barcelona",
+        "goalsFor": 1,
+        "goalsAgainst": 4,
+        "result": "L"
+      },
+      {
+        "date": "2026-11-29T17:30:00Z",
+        "opponent": "Villarreal CF",
+        "goalsFor": 1,
+        "goalsAgainst": 2,
+        "result": "L"
+      },
+      {
+        "date": "2026-11-21T20:00:00Z",
+        "opponent": "Real Madrid CF",
+        "goalsFor": 1,
+        "goalsAgainst": 2,
+        "result": "L"
+      }
+    ],
+    "Club Atlético de Madrid": [
+      {
+        "date": "2026-12-20T15:15:00Z",
+        "opponent": "RC Celta de Vigo",
+        "goalsFor": 2,
+        "goalsAgainst": 0,
+        "result": "W"
+      },
+      {
+        "date": "2026-12-13T13:00:00Z",
+        "opponent": "Valencia CF",
+        "goalsFor": 2,
+        "goalsAgainst": 2,
+        "result": "D"
+      },
+      {
+        "date": "2026-12-06T20:00:00Z",
+        "opponent": "Real Betis Balompié",
+        "goalsFor": 5,
+        "goalsAgainst": 6,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-02T20:30:00Z",
+        "opponent": "FC Barcelona",
+        "goalsFor": 1,
+        "goalsAgainst": 2,
+        "result": "L"
+      },
+      {
+        "date": "2026-11-28T17:30:00Z",
+        "opponent": "Elche CF",
+        "goalsFor": 3,
+        "goalsAgainst": 2,
+        "result": "W"
+      }
+    ],
+    "SC Freiburg": [
+      {
+        "date": "2026-12-20T14:30:00Z",
+        "opponent": "VfB Stuttgart",
+        "goalsFor": 2,
+        "goalsAgainst": 1,
+        "result": "W"
+      },
+      {
+        "date": "2026-12-13T14:30:00Z",
+        "opponent": "1. FSV Mainz 05",
+        "goalsFor": 4,
+        "goalsAgainst": 1,
+        "result": "W"
+      },
+      {
+        "date": "2026-12-05T14:30:00Z",
+        "opponent": "TSG 1899 Hoffenheim",
+        "goalsFor": 1,
+        "goalsAgainst": 1,
+        "result": "D"
+      },
+      {
+        "date": "2026-11-29T14:30:00Z",
+        "opponent": "RB Leipzig",
+        "goalsFor": 2,
+        "goalsAgainst": 2,
+        "result": "D"
+      },
+      {
+        "date": "2026-11-21T14:30:00Z",
+        "opponent": "SV 07 Elversberg",
+        "goalsFor": 1,
+        "goalsAgainst": 0,
+        "result": "W"
+      }
+    ],
+    "VfB Stuttgart": [
+      {
+        "date": "2026-12-20T14:30:00Z",
+        "opponent": "SC Freiburg",
+        "goalsFor": 1,
+        "goalsAgainst": 2,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-12T14:30:00Z",
+        "opponent": "1. FC Union Berlin",
+        "goalsFor": 2,
+        "goalsAgainst": 1,
+        "result": "W"
+      },
+      {
+        "date": "2026-12-06T16:30:00Z",
+        "opponent": "SV 07 Elversberg",
+        "goalsFor": 2,
+        "goalsAgainst": 5,
+        "result": "L"
+      },
+      {
+        "date": "2026-11-28T17:30:00Z",
+        "opponent": "Eintracht Frankfurt",
+        "goalsFor": 2,
+        "goalsAgainst": 2,
+        "result": "D"
+      },
+      {
+        "date": "2026-11-21T17:30:00Z",
+        "opponent": "FC Schalke 04",
+        "goalsFor": 0,
+        "goalsAgainst": 0,
+        "result": "D"
+      }
+    ],
+    "Brighton & Hove Albion FC": [
+      {
+        "date": "2026-12-20T14:00:00Z",
+        "opponent": "Ipswich Town FC",
+        "goalsFor": 4,
+        "goalsAgainst": 0,
+        "result": "W"
+      },
+      {
+        "date": "2026-12-13T14:00:00Z",
+        "opponent": "Everton FC",
+        "goalsFor": 2,
+        "goalsAgainst": 1,
+        "result": "W"
+      },
+      {
+        "date": "2026-12-05T17:30:00Z",
+        "opponent": "Nottingham Forest FC",
+        "goalsFor": 0,
+        "goalsAgainst": 0,
+        "result": "D"
+      },
+      {
+        "date": "2026-12-02T20:15:00Z",
+        "opponent": "AFC Bournemouth",
+        "goalsFor": 0,
+        "goalsAgainst": 0,
+        "result": "D"
+      },
+      {
+        "date": "2026-11-29T14:05:00Z",
+        "opponent": "Newcastle United FC",
+        "goalsFor": 0,
+        "goalsAgainst": 1,
+        "result": "L"
+      }
+    ],
+    "Ipswich Town FC": [
+      {
+        "date": "2026-12-20T14:00:00Z",
+        "opponent": "Brighton & Hove Albion FC",
+        "goalsFor": 0,
+        "goalsAgainst": 4,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-12T15:00:00Z",
+        "opponent": "Newcastle United FC",
+        "goalsFor": 0,
+        "goalsAgainst": 3,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-05T15:00:00Z",
+        "opponent": "Leeds United FC",
+        "goalsFor": 1,
+        "goalsAgainst": 2,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-01T20:00:00Z",
+        "opponent": "Coventry City FC",
+        "goalsFor": 0,
+        "goalsAgainst": 2,
+        "result": "L"
+      },
+      {
+        "date": "2026-11-28T17:30:00Z",
+        "opponent": "Aston Villa FC",
+        "goalsFor": 2,
+        "goalsAgainst": 2,
+        "result": "D"
+      }
+    ],
+    "Nottingham Forest FC": [
+      {
+        "date": "2026-12-20T14:00:00Z",
+        "opponent": "Everton FC",
+        "goalsFor": 2,
+        "goalsAgainst": 1,
+        "result": "W"
+      },
+      {
+        "date": "2026-12-13T14:00:00Z",
+        "opponent": "Sunderland AFC",
+        "goalsFor": 2,
+        "goalsAgainst": 2,
+        "result": "D"
+      },
+      {
+        "date": "2026-12-05T17:30:00Z",
+        "opponent": "Brighton & Hove Albion FC",
+        "goalsFor": 0,
+        "goalsAgainst": 0,
+        "result": "D"
+      },
+      {
+        "date": "2026-12-02T19:30:00Z",
+        "opponent": "Hull City AFC",
+        "goalsFor": 1,
+        "goalsAgainst": 1,
+        "result": "D"
+      },
+      {
+        "date": "2026-11-27T20:00:00Z",
+        "opponent": "Chelsea FC",
+        "goalsFor": 3,
+        "goalsAgainst": 2,
+        "result": "W"
+      }
+    ],
+    "Everton FC": [
+      {
+        "date": "2026-12-20T14:00:00Z",
+        "opponent": "Nottingham Forest FC",
+        "goalsFor": 1,
+        "goalsAgainst": 2,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-13T14:00:00Z",
+        "opponent": "Brighton & Hove Albion FC",
+        "goalsFor": 1,
+        "goalsAgainst": 2,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-06T14:00:00Z",
+        "opponent": "Fulham FC",
+        "goalsFor": 2,
+        "goalsAgainst": 2,
+        "result": "D"
+      },
+      {
+        "date": "2026-12-02T20:15:00Z",
+        "opponent": "Aston Villa FC",
+        "goalsFor": 1,
+        "goalsAgainst": 2,
+        "result": "L"
+      },
+      {
+        "date": "2026-11-29T12:00:00Z",
+        "opponent": "Liverpool FC",
+        "goalsFor": 1,
+        "goalsAgainst": 1,
+        "result": "D"
+      }
+    ],
+    "Sunderland AFC": [
+      {
+        "date": "2026-12-20T14:00:00Z",
+        "opponent": "Crystal Palace FC",
+        "goalsFor": 2,
+        "goalsAgainst": 2,
+        "result": "D"
+      },
+      {
+        "date": "2026-12-13T14:00:00Z",
+        "opponent": "Nottingham Forest FC",
+        "goalsFor": 2,
+        "goalsAgainst": 2,
+        "result": "D"
+      },
+      {
+        "date": "2026-12-06T14:00:00Z",
+        "opponent": "Newcastle United FC",
+        "goalsFor": 1,
+        "goalsAgainst": 0,
+        "result": "W"
+      },
+      {
+        "date": "2026-12-02T19:30:00Z",
+        "opponent": "Liverpool FC",
+        "goalsFor": 1,
+        "goalsAgainst": 2,
+        "result": "L"
+      },
+      {
+        "date": "2026-11-29T14:05:00Z",
+        "opponent": "Tottenham Hotspur FC",
+        "goalsFor": 0,
+        "goalsAgainst": 2,
+        "result": "L"
+      }
+    ],
+    "Crystal Palace FC": [
+      {
+        "date": "2026-12-20T14:00:00Z",
+        "opponent": "Sunderland AFC",
+        "goalsFor": 2,
+        "goalsAgainst": 2,
+        "result": "D"
+      },
+      {
+        "date": "2026-12-13T19:00:00Z",
+        "opponent": "Manchester United FC",
+        "goalsFor": 2,
+        "goalsAgainst": 1,
+        "result": "W"
+      },
+      {
+        "date": "2026-12-05T15:00:00Z",
+        "opponent": "Aston Villa FC",
+        "goalsFor": 3,
+        "goalsAgainst": 3,
+        "result": "D"
+      },
+      {
+        "date": "2026-12-02T19:30:00Z",
+        "opponent": "Chelsea FC",
+        "goalsFor": 1,
+        "goalsAgainst": 2,
+        "result": "L"
+      },
+      {
+        "date": "2026-11-29T14:05:00Z",
+        "opponent": "Hull City AFC",
+        "goalsFor": 2,
+        "goalsAgainst": 3,
+        "result": "L"
+      }
+    ],
+    "Torino FC": [
+      {
+        "date": "2026-12-20T14:00:00Z",
+        "opponent": "Cagliari Calcio",
+        "goalsFor": 1,
+        "goalsAgainst": 0,
+        "result": "W"
+      },
+      {
+        "date": "2026-12-13T14:00:00Z",
+        "opponent": "FC Internazionale Milano",
+        "goalsFor": 3,
+        "goalsAgainst": 3,
+        "result": "D"
+      },
+      {
+        "date": "2026-12-06T11:30:00Z",
+        "opponent": "Genoa CFC",
+        "goalsFor": 2,
+        "goalsAgainst": 2,
+        "result": "D"
+      },
+      {
+        "date": "2026-11-28T17:00:00Z",
+        "opponent": "SS Lazio",
+        "goalsFor": 1,
+        "goalsAgainst": 2,
+        "result": "L"
+      },
+      {
+        "date": "2026-11-21T19:45:00Z",
+        "opponent": "SSC Napoli",
+        "goalsFor": 0,
+        "goalsAgainst": 1,
+        "result": "L"
+      }
+    ],
+    "Cagliari Calcio": [
+      {
+        "date": "2026-12-20T14:00:00Z",
+        "opponent": "Torino FC",
+        "goalsFor": 0,
+        "goalsAgainst": 1,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-12T14:00:00Z",
+        "opponent": "Venezia FC",
+        "goalsFor": 0,
+        "goalsAgainst": 0,
+        "result": "D"
+      },
+      {
+        "date": "2026-12-07T19:45:00Z",
+        "opponent": "ACF Fiorentina",
+        "goalsFor": 1,
+        "goalsAgainst": 3,
+        "result": "L"
+      },
+      {
+        "date": "2026-11-30T19:45:00Z",
+        "opponent": "AC Milan",
+        "goalsFor": 0,
+        "goalsAgainst": 1,
+        "result": "L"
+      },
+      {
+        "date": "2026-11-21T14:00:00Z",
+        "opponent": "Como 1907",
+        "goalsFor": 0,
+        "goalsAgainst": 2,
+        "result": "L"
+      }
+    ],
+    "Venezia FC": [
+      {
+        "date": "2026-12-20T14:00:00Z",
+        "opponent": "AC Monza",
+        "goalsFor": 1,
+        "goalsAgainst": 2,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-12T14:00:00Z",
+        "opponent": "Cagliari Calcio",
+        "goalsFor": 0,
+        "goalsAgainst": 0,
+        "result": "D"
+      },
+      {
+        "date": "2026-12-07T17:30:00Z",
+        "opponent": "US Sassuolo Calcio",
+        "goalsFor": 2,
+        "goalsAgainst": 1,
+        "result": "W"
+      },
+      {
+        "date": "2026-11-27T19:45:00Z",
+        "opponent": "Bologna FC 1909",
+        "goalsFor": 0,
+        "goalsAgainst": 0,
+        "result": "D"
+      },
+      {
+        "date": "2026-11-22T11:30:00Z",
+        "opponent": "Juventus FC",
+        "goalsFor": 0,
+        "goalsAgainst": 4,
+        "result": "L"
+      }
+    ],
+    "AC Monza": [
+      {
+        "date": "2026-12-20T14:00:00Z",
+        "opponent": "Venezia FC",
+        "goalsFor": 2,
+        "goalsAgainst": 1,
+        "result": "W"
+      },
+      {
+        "date": "2026-12-14T19:45:00Z",
+        "opponent": "Juventus FC",
+        "goalsFor": 2,
+        "goalsAgainst": 1,
+        "result": "W"
+      },
+      {
+        "date": "2026-12-05T14:00:00Z",
+        "opponent": "Como 1907",
+        "goalsFor": 2,
+        "goalsAgainst": 0,
+        "result": "W"
+      },
+      {
+        "date": "2026-11-29T17:00:00Z",
+        "opponent": "AS Roma",
+        "goalsFor": 0,
+        "goalsAgainst": 4,
+        "result": "L"
+      },
+      {
+        "date": "2026-11-23T19:45:00Z",
+        "opponent": "ACF Fiorentina",
+        "goalsFor": 3,
+        "goalsAgainst": 0,
+        "result": "W"
+      }
+    ],
+    "Rayo Vallecano de Madrid": [
+      {
+        "date": "2026-12-20T13:00:00Z",
+        "opponent": "Málaga CF",
+        "goalsFor": 3,
+        "goalsAgainst": 2,
+        "result": "W"
+      },
+      {
+        "date": "2026-12-12T15:15:00Z",
+        "opponent": "Villarreal CF",
+        "goalsFor": 0,
+        "goalsAgainst": 2,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-09T19:00:00Z",
+        "opponent": "Athletic Club",
+        "goalsFor": 0,
+        "goalsAgainst": 5,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-05T15:15:00Z",
+        "opponent": "Levante UD",
+        "goalsFor": 2,
+        "goalsAgainst": 1,
+        "result": "W"
+      },
+      {
+        "date": "2026-11-28T13:00:00Z",
+        "opponent": "Real Betis Balompié",
+        "goalsFor": 1,
+        "goalsAgainst": 0,
+        "result": "W"
+      }
+    ],
+    "Málaga CF": [
+      {
+        "date": "2026-12-20T13:00:00Z",
+        "opponent": "Rayo Vallecano de Madrid",
+        "goalsFor": 2,
+        "goalsAgainst": 3,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-12T17:30:00Z",
+        "opponent": "FC Barcelona",
+        "goalsFor": 0,
+        "goalsAgainst": 6,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-07T20:00:00Z",
+        "opponent": "Sevilla FC",
+        "goalsFor": 1,
+        "goalsAgainst": 6,
+        "result": "L"
+      },
+      {
+        "date": "2026-11-28T15:15:00Z",
+        "opponent": "Athletic Club",
+        "goalsFor": 3,
+        "goalsAgainst": 4,
+        "result": "L"
+      },
+      {
+        "date": "2026-11-22T17:30:00Z",
+        "opponent": "CA Osasuna",
+        "goalsFor": 0,
+        "goalsAgainst": 1,
+        "result": "L"
+      }
+    ],
+    "ACF Fiorentina": [
+      {
+        "date": "2026-12-20T11:30:00Z",
+        "opponent": "Bologna FC 1909",
+        "goalsFor": 1,
+        "goalsAgainst": 3,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-13T17:00:00Z",
+        "opponent": "Parma Calcio 1913",
+        "goalsFor": 0,
+        "goalsAgainst": 1,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-07T19:45:00Z",
+        "opponent": "Cagliari Calcio",
+        "goalsFor": 3,
+        "goalsAgainst": 1,
+        "result": "W"
+      },
+      {
+        "date": "2026-11-29T11:30:00Z",
+        "opponent": "Udinese Calcio",
+        "goalsFor": 0,
+        "goalsAgainst": 1,
+        "result": "L"
+      },
+      {
+        "date": "2026-11-23T19:45:00Z",
+        "opponent": "AC Monza",
+        "goalsFor": 0,
+        "goalsAgainst": 3,
+        "result": "L"
+      }
+    ],
+    "Bologna FC 1909": [
+      {
+        "date": "2026-12-20T11:30:00Z",
+        "opponent": "ACF Fiorentina",
+        "goalsFor": 3,
+        "goalsAgainst": 1,
+        "result": "W"
+      },
+      {
+        "date": "2026-12-12T19:45:00Z",
+        "opponent": "Como 1907",
+        "goalsFor": 1,
+        "goalsAgainst": 2,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-04T19:45:00Z",
+        "opponent": "AS Roma",
+        "goalsFor": 1,
+        "goalsAgainst": 0,
+        "result": "W"
+      },
+      {
+        "date": "2026-11-27T19:45:00Z",
+        "opponent": "Venezia FC",
+        "goalsFor": 0,
+        "goalsAgainst": 0,
+        "result": "D"
+      },
+      {
+        "date": "2026-11-22T14:00:00Z",
+        "opponent": "Udinese Calcio",
+        "goalsFor": 1,
+        "goalsAgainst": 1,
+        "result": "D"
+      }
+    ],
+    "FC Barcelona": [
+      {
+        "date": "2026-12-19T20:00:00Z",
+        "opponent": "Real Sociedad de Fútbol",
+        "goalsFor": 3,
+        "goalsAgainst": 0,
+        "result": "W"
+      },
+      {
+        "date": "2026-12-12T17:30:00Z",
+        "opponent": "Málaga CF",
+        "goalsFor": 6,
+        "goalsAgainst": 0,
+        "result": "W"
+      },
+      {
+        "date": "2026-12-05T20:00:00Z",
+        "opponent": "RC Celta de Vigo",
+        "goalsFor": 4,
+        "goalsAgainst": 1,
+        "result": "W"
+      },
+      {
+        "date": "2026-12-02T20:30:00Z",
+        "opponent": "Club Atlético de Madrid",
+        "goalsFor": 2,
+        "goalsAgainst": 1,
+        "result": "W"
+      },
+      {
+        "date": "2026-11-29T15:15:00Z",
+        "opponent": "RC Deportivo La Coruña",
+        "goalsFor": 5,
+        "goalsAgainst": 1,
+        "result": "W"
+      }
+    ],
+    "Real Sociedad de Fútbol": [
+      {
+        "date": "2026-12-19T20:00:00Z",
+        "opponent": "FC Barcelona",
+        "goalsFor": 0,
+        "goalsAgainst": 3,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-13T17:30:00Z",
+        "opponent": "Getafe CF",
+        "goalsFor": 2,
+        "goalsAgainst": 0,
+        "result": "W"
+      },
+      {
+        "date": "2026-12-05T17:30:00Z",
+        "opponent": "Villarreal CF",
+        "goalsFor": 1,
+        "goalsAgainst": 3,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-02T18:00:00Z",
+        "opponent": "Real Madrid CF",
+        "goalsFor": 0,
+        "goalsAgainst": 4,
+        "result": "L"
+      },
+      {
+        "date": "2026-11-29T20:00:00Z",
+        "opponent": "Sevilla FC",
+        "goalsFor": 2,
+        "goalsAgainst": 4,
+        "result": "L"
+      }
+    ],
+    "AS Roma": [
+      {
+        "date": "2026-12-19T19:45:00Z",
+        "opponent": "Juventus FC",
+        "goalsFor": 0,
+        "goalsAgainst": 3,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-13T11:30:00Z",
+        "opponent": "SS Lazio",
+        "goalsFor": 1,
+        "goalsAgainst": 2,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-04T19:45:00Z",
+        "opponent": "Bologna FC 1909",
+        "goalsFor": 0,
+        "goalsAgainst": 1,
+        "result": "L"
+      },
+      {
+        "date": "2026-11-29T17:00:00Z",
+        "opponent": "AC Monza",
+        "goalsFor": 4,
+        "goalsAgainst": 0,
+        "result": "W"
+      },
+      {
+        "date": "2026-11-21T17:00:00Z",
+        "opponent": "Parma Calcio 1913",
+        "goalsFor": 5,
+        "goalsAgainst": 1,
+        "result": "W"
+      }
+    ],
+    "Juventus FC": [
+      {
+        "date": "2026-12-19T19:45:00Z",
+        "opponent": "AS Roma",
+        "goalsFor": 3,
+        "goalsAgainst": 0,
+        "result": "W"
+      },
+      {
+        "date": "2026-12-14T19:45:00Z",
+        "opponent": "AC Monza",
+        "goalsFor": 1,
+        "goalsAgainst": 2,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-06T17:00:00Z",
+        "opponent": "Udinese Calcio",
+        "goalsFor": 4,
+        "goalsAgainst": 0,
+        "result": "W"
+      },
+      {
+        "date": "2026-11-29T19:45:00Z",
+        "opponent": "Como 1907",
+        "goalsFor": 0,
+        "goalsAgainst": 3,
+        "result": "L"
+      },
+      {
+        "date": "2026-11-22T11:30:00Z",
+        "opponent": "Venezia FC",
+        "goalsFor": 4,
+        "goalsAgainst": 0,
+        "result": "W"
+      }
+    ],
+    "Liverpool FC": [
+      {
+        "date": "2026-12-19T17:30:00Z",
+        "opponent": "Tottenham Hotspur FC",
+        "goalsFor": 2,
+        "goalsAgainst": 1,
+        "result": "W"
+      },
+      {
+        "date": "2026-12-12T15:00:00Z",
+        "opponent": "Leeds United FC",
+        "goalsFor": 0,
+        "goalsAgainst": 0,
+        "result": "D"
+      },
+      {
+        "date": "2026-12-05T12:30:00Z",
+        "opponent": "Chelsea FC",
+        "goalsFor": 0,
+        "goalsAgainst": 3,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-02T19:30:00Z",
+        "opponent": "Sunderland AFC",
+        "goalsFor": 2,
+        "goalsAgainst": 1,
+        "result": "W"
+      },
+      {
+        "date": "2026-11-29T12:00:00Z",
+        "opponent": "Everton FC",
+        "goalsFor": 1,
+        "goalsAgainst": 1,
+        "result": "D"
+      }
+    ],
+    "Tottenham Hotspur FC": [
+      {
+        "date": "2026-12-19T17:30:00Z",
+        "opponent": "Liverpool FC",
+        "goalsFor": 1,
+        "goalsAgainst": 2,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-14T20:00:00Z",
+        "opponent": "Hull City AFC",
+        "goalsFor": 0,
+        "goalsAgainst": 2,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-06T16:30:00Z",
+        "opponent": "Arsenal FC",
+        "goalsFor": 1,
+        "goalsAgainst": 1,
+        "result": "D"
+      },
+      {
+        "date": "2026-12-03T20:00:00Z",
+        "opponent": "Fulham FC",
+        "goalsFor": 1,
+        "goalsAgainst": 1,
+        "result": "D"
+      },
+      {
+        "date": "2026-11-29T14:05:00Z",
+        "opponent": "Sunderland AFC",
+        "goalsFor": 2,
+        "goalsAgainst": 0,
+        "result": "W"
+      }
+    ],
+    "CA Osasuna": [
+      {
+        "date": "2026-12-19T17:30:00Z",
+        "opponent": "Villarreal CF",
+        "goalsFor": 1,
+        "goalsAgainst": 3,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-13T20:00:00Z",
+        "opponent": "Real Madrid CF",
+        "goalsFor": 0,
+        "goalsAgainst": 5,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-06T13:00:00Z",
+        "opponent": "Elche CF",
+        "goalsFor": 2,
+        "goalsAgainst": 0,
+        "result": "W"
+      },
+      {
+        "date": "2026-11-29T13:00:00Z",
+        "opponent": "Valencia CF",
+        "goalsFor": 1,
+        "goalsAgainst": 1,
+        "result": "D"
+      },
+      {
+        "date": "2026-11-22T17:30:00Z",
+        "opponent": "Málaga CF",
+        "goalsFor": 1,
+        "goalsAgainst": 0,
+        "result": "W"
+      }
+    ],
+    "Villarreal CF": [
+      {
+        "date": "2026-12-19T17:30:00Z",
+        "opponent": "CA Osasuna",
+        "goalsFor": 3,
+        "goalsAgainst": 1,
+        "result": "W"
+      },
+      {
+        "date": "2026-12-12T15:15:00Z",
+        "opponent": "Rayo Vallecano de Madrid",
+        "goalsFor": 2,
+        "goalsAgainst": 0,
+        "result": "W"
+      },
+      {
+        "date": "2026-12-05T17:30:00Z",
+        "opponent": "Real Sociedad de Fútbol",
+        "goalsFor": 3,
+        "goalsAgainst": 1,
+        "result": "W"
+      },
+      {
+        "date": "2026-11-29T17:30:00Z",
+        "opponent": "RC Celta de Vigo",
+        "goalsFor": 2,
+        "goalsAgainst": 1,
+        "result": "W"
+      },
+      {
+        "date": "2026-11-22T13:00:00Z",
+        "opponent": "FC Barcelona",
+        "goalsFor": 2,
+        "goalsAgainst": 3,
+        "result": "L"
+      }
+    ],
+    "RB Leipzig": [
+      {
+        "date": "2026-12-19T17:30:00Z",
+        "opponent": "Borussia Dortmund",
+        "goalsFor": 2,
+        "goalsAgainst": 0,
+        "result": "W"
+      },
+      {
+        "date": "2026-12-12T14:30:00Z",
+        "opponent": "1. FC Köln",
+        "goalsFor": 1,
+        "goalsAgainst": 4,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-05T14:30:00Z",
+        "opponent": "1. FSV Mainz 05",
+        "goalsFor": 1,
+        "goalsAgainst": 3,
+        "result": "L"
+      },
+      {
+        "date": "2026-11-29T14:30:00Z",
+        "opponent": "SC Freiburg",
+        "goalsFor": 2,
+        "goalsAgainst": 2,
+        "result": "D"
+      },
+      {
+        "date": "2026-11-21T14:30:00Z",
+        "opponent": "1. FC Union Berlin",
+        "goalsFor": 5,
+        "goalsAgainst": 1,
+        "result": "W"
+      }
+    ],
+    "Borussia Dortmund": [
+      {
+        "date": "2026-12-19T17:30:00Z",
+        "opponent": "RB Leipzig",
+        "goalsFor": 0,
+        "goalsAgainst": 2,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-12T14:30:00Z",
+        "opponent": "FC Augsburg",
+        "goalsFor": 4,
+        "goalsAgainst": 2,
+        "result": "W"
+      },
+      {
+        "date": "2026-12-06T14:30:00Z",
+        "opponent": "FC Schalke 04",
+        "goalsFor": 1,
+        "goalsAgainst": 0,
+        "result": "W"
+      },
+      {
+        "date": "2026-11-29T18:30:00Z",
+        "opponent": "Bayer 04 Leverkusen",
+        "goalsFor": 1,
+        "goalsAgainst": 2,
+        "result": "L"
+      },
+      {
+        "date": "2026-11-21T14:30:00Z",
+        "opponent": "Borussia Mönchengladbach",
+        "goalsFor": 1,
+        "goalsAgainst": 0,
+        "result": "W"
+      }
+    ],
     "AC Milan": [
+      {
+        "date": "2026-12-19T17:00:00Z",
+        "opponent": "Como 1907",
+        "goalsFor": 1,
+        "goalsAgainst": 1,
+        "result": "D"
+      },
       {
         "date": "2026-12-13T19:45:00Z",
         "opponent": "SSC Napoli",
@@ -449,12 +1677,1078 @@
         "goalsFor": 5,
         "goalsAgainst": 1,
         "result": "W"
+      }
+    ],
+    "Como 1907": [
+      {
+        "date": "2026-12-19T17:00:00Z",
+        "opponent": "AC Milan",
+        "goalsFor": 1,
+        "goalsAgainst": 1,
+        "result": "D"
       },
       {
-        "date": "2026-11-08T14:00:00Z",
-        "opponent": "Genoa CFC",
+        "date": "2026-12-12T19:45:00Z",
+        "opponent": "Bologna FC 1909",
         "goalsFor": 2,
         "goalsAgainst": 1,
+        "result": "W"
+      },
+      {
+        "date": "2026-12-05T14:00:00Z",
+        "opponent": "AC Monza",
+        "goalsFor": 0,
+        "goalsAgainst": 2,
+        "result": "L"
+      },
+      {
+        "date": "2026-11-29T19:45:00Z",
+        "opponent": "Juventus FC",
+        "goalsFor": 3,
+        "goalsAgainst": 0,
+        "result": "W"
+      },
+      {
+        "date": "2026-11-21T14:00:00Z",
+        "opponent": "Cagliari Calcio",
+        "goalsFor": 2,
+        "goalsAgainst": 0,
+        "result": "W"
+      }
+    ],
+    "Valencia CF": [
+      {
+        "date": "2026-12-19T15:15:00Z",
+        "opponent": "RCD Espanyol de Barcelona",
+        "goalsFor": 0,
+        "goalsAgainst": 2,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-13T13:00:00Z",
+        "opponent": "Club Atlético de Madrid",
+        "goalsFor": 2,
+        "goalsAgainst": 2,
+        "result": "D"
+      },
+      {
+        "date": "2026-12-06T17:30:00Z",
+        "opponent": "Getafe CF",
+        "goalsFor": 3,
+        "goalsAgainst": 0,
+        "result": "W"
+      },
+      {
+        "date": "2026-11-29T13:00:00Z",
+        "opponent": "CA Osasuna",
+        "goalsFor": 1,
+        "goalsAgainst": 1,
+        "result": "D"
+      },
+      {
+        "date": "2026-11-21T15:15:00Z",
+        "opponent": "Rayo Vallecano de Madrid",
+        "goalsFor": 1,
+        "goalsAgainst": 0,
+        "result": "W"
+      }
+    ],
+    "RCD Espanyol de Barcelona": [
+      {
+        "date": "2026-12-19T15:15:00Z",
+        "opponent": "Valencia CF",
+        "goalsFor": 2,
+        "goalsAgainst": 0,
+        "result": "W"
+      },
+      {
+        "date": "2026-12-14T20:00:00Z",
+        "opponent": "RC Celta de Vigo",
+        "goalsFor": 1,
+        "goalsAgainst": 1,
+        "result": "D"
+      },
+      {
+        "date": "2026-12-04T20:00:00Z",
+        "opponent": "Deportivo Alavés",
+        "goalsFor": 2,
+        "goalsAgainst": 2,
+        "result": "D"
+      },
+      {
+        "date": "2026-11-30T20:00:00Z",
+        "opponent": "Getafe CF",
+        "goalsFor": 0,
+        "goalsAgainst": 0,
+        "result": "D"
+      },
+      {
+        "date": "2026-11-20T20:00:00Z",
+        "opponent": "Athletic Club",
+        "goalsFor": 1,
+        "goalsAgainst": 0,
+        "result": "W"
+      }
+    ],
+    "Leeds United FC": [
+      {
+        "date": "2026-12-19T15:00:00Z",
+        "opponent": "Fulham FC",
+        "goalsFor": 3,
+        "goalsAgainst": 0,
+        "result": "W"
+      },
+      {
+        "date": "2026-12-12T15:00:00Z",
+        "opponent": "Liverpool FC",
+        "goalsFor": 0,
+        "goalsAgainst": 0,
+        "result": "D"
+      },
+      {
+        "date": "2026-12-05T15:00:00Z",
+        "opponent": "Ipswich Town FC",
+        "goalsFor": 2,
+        "goalsAgainst": 1,
+        "result": "W"
+      },
+      {
+        "date": "2026-12-02T19:30:00Z",
+        "opponent": "Manchester City FC",
+        "goalsFor": 0,
+        "goalsAgainst": 2,
+        "result": "L"
+      },
+      {
+        "date": "2026-11-28T15:00:00Z",
+        "opponent": "Coventry City FC",
+        "goalsFor": 3,
+        "goalsAgainst": 0,
+        "result": "W"
+      }
+    ],
+    "Fulham FC": [
+      {
+        "date": "2026-12-19T15:00:00Z",
+        "opponent": "Leeds United FC",
+        "goalsFor": 0,
+        "goalsAgainst": 3,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-12T15:00:00Z",
+        "opponent": "Brentford FC",
+        "goalsFor": 0,
+        "goalsAgainst": 2,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-06T14:00:00Z",
+        "opponent": "Everton FC",
+        "goalsFor": 2,
+        "goalsAgainst": 2,
+        "result": "D"
+      },
+      {
+        "date": "2026-12-03T20:00:00Z",
+        "opponent": "Tottenham Hotspur FC",
+        "goalsFor": 1,
+        "goalsAgainst": 1,
+        "result": "D"
+      },
+      {
+        "date": "2026-11-29T14:05:00Z",
+        "opponent": "AFC Bournemouth",
+        "goalsFor": 1,
+        "goalsAgainst": 2,
+        "result": "L"
+      }
+    ],
+    "Manchester City FC": [
+      {
+        "date": "2026-12-19T15:00:00Z",
+        "opponent": "Hull City AFC",
+        "goalsFor": 2,
+        "goalsAgainst": 1,
+        "result": "W"
+      },
+      {
+        "date": "2026-12-12T17:30:00Z",
+        "opponent": "Chelsea FC",
+        "goalsFor": 3,
+        "goalsAgainst": 3,
+        "result": "D"
+      },
+      {
+        "date": "2026-12-05T20:00:00Z",
+        "opponent": "Brentford FC",
+        "goalsFor": 1,
+        "goalsAgainst": 1,
+        "result": "D"
+      },
+      {
+        "date": "2026-12-02T19:30:00Z",
+        "opponent": "Leeds United FC",
+        "goalsFor": 2,
+        "goalsAgainst": 0,
+        "result": "W"
+      },
+      {
+        "date": "2026-11-29T16:30:00Z",
+        "opponent": "Arsenal FC",
+        "goalsFor": 2,
+        "goalsAgainst": 2,
+        "result": "D"
+      }
+    ],
+    "Hull City AFC": [
+      {
+        "date": "2026-12-19T15:00:00Z",
+        "opponent": "Manchester City FC",
+        "goalsFor": 1,
+        "goalsAgainst": 2,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-14T20:00:00Z",
+        "opponent": "Tottenham Hotspur FC",
+        "goalsFor": 2,
+        "goalsAgainst": 0,
+        "result": "W"
+      },
+      {
+        "date": "2026-12-05T15:00:00Z",
+        "opponent": "AFC Bournemouth",
+        "goalsFor": 2,
+        "goalsAgainst": 0,
+        "result": "W"
+      },
+      {
+        "date": "2026-12-02T19:30:00Z",
+        "opponent": "Nottingham Forest FC",
+        "goalsFor": 1,
+        "goalsAgainst": 1,
+        "result": "D"
+      },
+      {
+        "date": "2026-11-29T14:05:00Z",
+        "opponent": "Crystal Palace FC",
+        "goalsFor": 3,
+        "goalsAgainst": 2,
+        "result": "W"
+      }
+    ],
+    "AFC Bournemouth": [
+      {
+        "date": "2026-12-19T15:00:00Z",
+        "opponent": "Coventry City FC",
+        "goalsFor": 1,
+        "goalsAgainst": 1,
+        "result": "D"
+      },
+      {
+        "date": "2026-12-13T14:00:00Z",
+        "opponent": "Arsenal FC",
+        "goalsFor": 1,
+        "goalsAgainst": 4,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-05T15:00:00Z",
+        "opponent": "Hull City AFC",
+        "goalsFor": 0,
+        "goalsAgainst": 2,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-02T20:15:00Z",
+        "opponent": "Brighton & Hove Albion FC",
+        "goalsFor": 0,
+        "goalsAgainst": 0,
+        "result": "D"
+      },
+      {
+        "date": "2026-11-29T14:05:00Z",
+        "opponent": "Fulham FC",
+        "goalsFor": 2,
+        "goalsAgainst": 1,
+        "result": "W"
+      }
+    ],
+    "Coventry City FC": [
+      {
+        "date": "2026-12-19T15:00:00Z",
+        "opponent": "AFC Bournemouth",
+        "goalsFor": 1,
+        "goalsAgainst": 1,
+        "result": "D"
+      },
+      {
+        "date": "2026-12-13T16:30:00Z",
+        "opponent": "Aston Villa FC",
+        "goalsFor": 0,
+        "goalsAgainst": 6,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-05T16:35:00Z",
+        "opponent": "Manchester United FC",
+        "goalsFor": 1,
+        "goalsAgainst": 3,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-01T20:00:00Z",
+        "opponent": "Ipswich Town FC",
+        "goalsFor": 2,
+        "goalsAgainst": 0,
+        "result": "W"
+      },
+      {
+        "date": "2026-11-28T15:00:00Z",
+        "opponent": "Leeds United FC",
+        "goalsFor": 0,
+        "goalsAgainst": 3,
+        "result": "L"
+      }
+    ],
+    "SV 07 Elversberg": [
+      {
+        "date": "2026-12-19T14:30:00Z",
+        "opponent": "Hamburger SV",
+        "goalsFor": 1,
+        "goalsAgainst": 1,
+        "result": "D"
+      },
+      {
+        "date": "2026-12-12T14:30:00Z",
+        "opponent": "SC Paderborn 07",
+        "goalsFor": 4,
+        "goalsAgainst": 1,
+        "result": "W"
+      },
+      {
+        "date": "2026-12-06T16:30:00Z",
+        "opponent": "VfB Stuttgart",
+        "goalsFor": 5,
+        "goalsAgainst": 2,
+        "result": "W"
+      },
+      {
+        "date": "2026-11-28T14:30:00Z",
+        "opponent": "1. FC Köln",
+        "goalsFor": 0,
+        "goalsAgainst": 5,
+        "result": "L"
+      },
+      {
+        "date": "2026-11-21T14:30:00Z",
+        "opponent": "SC Freiburg",
+        "goalsFor": 0,
+        "goalsAgainst": 1,
+        "result": "L"
+      }
+    ],
+    "Hamburger SV": [
+      {
+        "date": "2026-12-19T14:30:00Z",
+        "opponent": "SV 07 Elversberg",
+        "goalsFor": 1,
+        "goalsAgainst": 1,
+        "result": "D"
+      },
+      {
+        "date": "2026-12-11T19:30:00Z",
+        "opponent": "FC Schalke 04",
+        "goalsFor": 1,
+        "goalsAgainst": 3,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-05T14:30:00Z",
+        "opponent": "1. FC Union Berlin",
+        "goalsFor": 2,
+        "goalsAgainst": 1,
+        "result": "W"
+      },
+      {
+        "date": "2026-11-28T14:30:00Z",
+        "opponent": "FC Bayern München",
+        "goalsFor": 0,
+        "goalsAgainst": 0,
+        "result": "D"
+      },
+      {
+        "date": "2026-11-22T16:30:00Z",
+        "opponent": "SV Werder Bremen",
+        "goalsFor": 0,
+        "goalsAgainst": 4,
+        "result": "L"
+      }
+    ],
+    "Bayer 04 Leverkusen": [
+      {
+        "date": "2026-12-19T14:30:00Z",
+        "opponent": "Eintracht Frankfurt",
+        "goalsFor": 4,
+        "goalsAgainst": 1,
+        "result": "W"
+      },
+      {
+        "date": "2026-12-13T18:30:00Z",
+        "opponent": "SV Werder Bremen",
+        "goalsFor": 3,
+        "goalsAgainst": 0,
+        "result": "W"
+      },
+      {
+        "date": "2026-12-05T14:30:00Z",
+        "opponent": "Borussia Mönchengladbach",
+        "goalsFor": 3,
+        "goalsAgainst": 1,
+        "result": "W"
+      },
+      {
+        "date": "2026-11-29T18:30:00Z",
+        "opponent": "Borussia Dortmund",
+        "goalsFor": 2,
+        "goalsAgainst": 1,
+        "result": "W"
+      },
+      {
+        "date": "2026-11-21T14:30:00Z",
+        "opponent": "SC Paderborn 07",
+        "goalsFor": 4,
+        "goalsAgainst": 0,
+        "result": "W"
+      }
+    ],
+    "Eintracht Frankfurt": [
+      {
+        "date": "2026-12-19T14:30:00Z",
+        "opponent": "Bayer 04 Leverkusen",
+        "goalsFor": 1,
+        "goalsAgainst": 4,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-12T17:30:00Z",
+        "opponent": "Borussia Mönchengladbach",
+        "goalsFor": 2,
+        "goalsAgainst": 2,
+        "result": "D"
+      },
+      {
+        "date": "2026-12-05T17:30:00Z",
+        "opponent": "SV Werder Bremen",
+        "goalsFor": 2,
+        "goalsAgainst": 1,
+        "result": "W"
+      },
+      {
+        "date": "2026-11-28T17:30:00Z",
+        "opponent": "VfB Stuttgart",
+        "goalsFor": 2,
+        "goalsAgainst": 2,
+        "result": "D"
+      },
+      {
+        "date": "2026-11-21T14:30:00Z",
+        "opponent": "TSG 1899 Hoffenheim",
+        "goalsFor": 1,
+        "goalsAgainst": 0,
+        "result": "W"
+      }
+    ],
+    "1. FSV Mainz 05": [
+      {
+        "date": "2026-12-19T14:30:00Z",
+        "opponent": "1. FC Köln",
+        "goalsFor": 2,
+        "goalsAgainst": 2,
+        "result": "D"
+      },
+      {
+        "date": "2026-12-13T14:30:00Z",
+        "opponent": "SC Freiburg",
+        "goalsFor": 1,
+        "goalsAgainst": 4,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-05T14:30:00Z",
+        "opponent": "RB Leipzig",
+        "goalsFor": 3,
+        "goalsAgainst": 1,
+        "result": "W"
+      },
+      {
+        "date": "2026-11-28T14:30:00Z",
+        "opponent": "1. FC Union Berlin",
+        "goalsFor": 2,
+        "goalsAgainst": 1,
+        "result": "W"
+      },
+      {
+        "date": "2026-11-22T14:30:00Z",
+        "opponent": "FC Augsburg",
+        "goalsFor": 1,
+        "goalsAgainst": 3,
+        "result": "L"
+      }
+    ],
+    "1. FC Köln": [
+      {
+        "date": "2026-12-19T14:30:00Z",
+        "opponent": "1. FSV Mainz 05",
+        "goalsFor": 2,
+        "goalsAgainst": 2,
+        "result": "D"
+      },
+      {
+        "date": "2026-12-12T14:30:00Z",
+        "opponent": "RB Leipzig",
+        "goalsFor": 4,
+        "goalsAgainst": 1,
+        "result": "W"
+      },
+      {
+        "date": "2026-12-05T14:30:00Z",
+        "opponent": "FC Augsburg",
+        "goalsFor": 0,
+        "goalsAgainst": 2,
+        "result": "L"
+      },
+      {
+        "date": "2026-11-28T14:30:00Z",
+        "opponent": "SV 07 Elversberg",
+        "goalsFor": 5,
+        "goalsAgainst": 0,
+        "result": "W"
+      },
+      {
+        "date": "2026-11-20T19:30:00Z",
+        "opponent": "FC Bayern München",
+        "goalsFor": 1,
+        "goalsAgainst": 1,
+        "result": "D"
+      }
+    ],
+    "FC Augsburg": [
+      {
+        "date": "2026-12-19T14:30:00Z",
+        "opponent": "SC Paderborn 07",
+        "goalsFor": 3,
+        "goalsAgainst": 2,
+        "result": "W"
+      },
+      {
+        "date": "2026-12-12T14:30:00Z",
+        "opponent": "Borussia Dortmund",
+        "goalsFor": 2,
+        "goalsAgainst": 4,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-05T14:30:00Z",
+        "opponent": "1. FC Köln",
+        "goalsFor": 2,
+        "goalsAgainst": 0,
+        "result": "W"
+      },
+      {
+        "date": "2026-11-29T16:30:00Z",
+        "opponent": "TSG 1899 Hoffenheim",
+        "goalsFor": 4,
+        "goalsAgainst": 0,
+        "result": "W"
+      },
+      {
+        "date": "2026-11-22T14:30:00Z",
+        "opponent": "1. FSV Mainz 05",
+        "goalsFor": 3,
+        "goalsAgainst": 1,
+        "result": "W"
+      }
+    ],
+    "SC Paderborn 07": [
+      {
+        "date": "2026-12-19T14:30:00Z",
+        "opponent": "FC Augsburg",
+        "goalsFor": 2,
+        "goalsAgainst": 3,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-12T14:30:00Z",
+        "opponent": "SV 07 Elversberg",
+        "goalsFor": 1,
+        "goalsAgainst": 4,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-04T19:30:00Z",
+        "opponent": "FC Bayern München",
+        "goalsFor": 0,
+        "goalsAgainst": 1,
+        "result": "L"
+      },
+      {
+        "date": "2026-11-28T14:30:00Z",
+        "opponent": "FC Schalke 04",
+        "goalsFor": 8,
+        "goalsAgainst": 1,
+        "result": "W"
+      },
+      {
+        "date": "2026-11-21T14:30:00Z",
+        "opponent": "Bayer 04 Leverkusen",
+        "goalsFor": 0,
+        "goalsAgainst": 4,
+        "result": "L"
+      }
+    ],
+    "US Sassuolo Calcio": [
+      {
+        "date": "2026-12-19T14:00:00Z",
+        "opponent": "Parma Calcio 1913",
+        "goalsFor": 4,
+        "goalsAgainst": 1,
+        "result": "W"
+      },
+      {
+        "date": "2026-12-12T17:00:00Z",
+        "opponent": "US Lecce",
+        "goalsFor": 1,
+        "goalsAgainst": 0,
+        "result": "W"
+      },
+      {
+        "date": "2026-12-07T17:30:00Z",
+        "opponent": "Venezia FC",
+        "goalsFor": 1,
+        "goalsAgainst": 2,
+        "result": "L"
+      },
+      {
+        "date": "2026-11-29T14:00:00Z",
+        "opponent": "SSC Napoli",
+        "goalsFor": 0,
+        "goalsAgainst": 0,
+        "result": "D"
+      },
+      {
+        "date": "2026-11-22T14:00:00Z",
+        "opponent": "Genoa CFC",
+        "goalsFor": 0,
+        "goalsAgainst": 2,
+        "result": "L"
+      }
+    ],
+    "Parma Calcio 1913": [
+      {
+        "date": "2026-12-19T14:00:00Z",
+        "opponent": "US Sassuolo Calcio",
+        "goalsFor": 1,
+        "goalsAgainst": 4,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-13T17:00:00Z",
+        "opponent": "ACF Fiorentina",
+        "goalsFor": 1,
+        "goalsAgainst": 0,
+        "result": "W"
+      },
+      {
+        "date": "2026-12-06T19:45:00Z",
+        "opponent": "AC Milan",
+        "goalsFor": 0,
+        "goalsAgainst": 1,
+        "result": "L"
+      },
+      {
+        "date": "2026-11-28T14:00:00Z",
+        "opponent": "Frosinone Calcio",
+        "goalsFor": 0,
+        "goalsAgainst": 3,
+        "result": "L"
+      },
+      {
+        "date": "2026-11-21T17:00:00Z",
+        "opponent": "AS Roma",
+        "goalsFor": 1,
+        "goalsAgainst": 5,
+        "result": "L"
+      }
+    ],
+    "Sevilla FC": [
+      {
+        "date": "2026-12-19T13:00:00Z",
+        "opponent": "Real Racing Club de Santander",
+        "goalsFor": 4,
+        "goalsAgainst": 0,
+        "result": "W"
+      },
+      {
+        "date": "2026-12-11T20:00:00Z",
+        "opponent": "Elche CF",
+        "goalsFor": 0,
+        "goalsAgainst": 0,
+        "result": "D"
+      },
+      {
+        "date": "2026-12-07T20:00:00Z",
+        "opponent": "Málaga CF",
+        "goalsFor": 6,
+        "goalsAgainst": 1,
+        "result": "W"
+      },
+      {
+        "date": "2026-11-29T20:00:00Z",
+        "opponent": "Real Sociedad de Fútbol",
+        "goalsFor": 4,
+        "goalsAgainst": 2,
+        "result": "W"
+      },
+      {
+        "date": "2026-11-21T17:30:00Z",
+        "opponent": "Real Betis Balompié",
+        "goalsFor": 1,
+        "goalsAgainst": 1,
+        "result": "D"
+      }
+    ],
+    "Real Racing Club de Santander": [
+      {
+        "date": "2026-12-19T13:00:00Z",
+        "opponent": "Sevilla FC",
+        "goalsFor": 0,
+        "goalsAgainst": 4,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-12T20:00:00Z",
+        "opponent": "Real Betis Balompié",
+        "goalsFor": 1,
+        "goalsAgainst": 1,
+        "result": "D"
+      },
+      {
+        "date": "2026-12-05T13:00:00Z",
+        "opponent": "RC Deportivo La Coruña",
+        "goalsFor": 1,
+        "goalsAgainst": 2,
+        "result": "L"
+      },
+      {
+        "date": "2026-11-27T20:00:00Z",
+        "opponent": "Levante UD",
+        "goalsFor": 3,
+        "goalsAgainst": 1,
+        "result": "W"
+      },
+      {
+        "date": "2026-11-22T15:15:00Z",
+        "opponent": "Real Sociedad de Fútbol",
+        "goalsFor": 3,
+        "goalsAgainst": 2,
+        "result": "W"
+      }
+    ],
+    "Brentford FC": [
+      {
+        "date": "2026-12-19T12:30:00Z",
+        "opponent": "Newcastle United FC",
+        "goalsFor": 1,
+        "goalsAgainst": 4,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-12T15:00:00Z",
+        "opponent": "Fulham FC",
+        "goalsFor": 2,
+        "goalsAgainst": 0,
+        "result": "W"
+      },
+      {
+        "date": "2026-12-05T20:00:00Z",
+        "opponent": "Manchester City FC",
+        "goalsFor": 1,
+        "goalsAgainst": 1,
+        "result": "D"
+      },
+      {
+        "date": "2026-12-02T20:15:00Z",
+        "opponent": "Arsenal FC",
+        "goalsFor": 1,
+        "goalsAgainst": 1,
+        "result": "D"
+      },
+      {
+        "date": "2026-11-28T15:00:00Z",
+        "opponent": "Manchester United FC",
+        "goalsFor": 4,
+        "goalsAgainst": 0,
+        "result": "W"
+      }
+    ],
+    "Newcastle United FC": [
+      {
+        "date": "2026-12-19T12:30:00Z",
+        "opponent": "Brentford FC",
+        "goalsFor": 4,
+        "goalsAgainst": 1,
+        "result": "W"
+      },
+      {
+        "date": "2026-12-12T15:00:00Z",
+        "opponent": "Ipswich Town FC",
+        "goalsFor": 3,
+        "goalsAgainst": 0,
+        "result": "W"
+      },
+      {
+        "date": "2026-12-06T14:00:00Z",
+        "opponent": "Sunderland AFC",
+        "goalsFor": 0,
+        "goalsAgainst": 1,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-02T20:15:00Z",
+        "opponent": "Manchester United FC",
+        "goalsFor": 2,
+        "goalsAgainst": 1,
+        "result": "W"
+      },
+      {
+        "date": "2026-11-29T14:05:00Z",
+        "opponent": "Brighton & Hove Albion FC",
+        "goalsFor": 1,
+        "goalsAgainst": 0,
+        "result": "W"
+      }
+    ],
+    "US Lecce": [
+      {
+        "date": "2026-12-18T19:45:00Z",
+        "opponent": "FC Internazionale Milano",
+        "goalsFor": 1,
+        "goalsAgainst": 5,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-12T17:00:00Z",
+        "opponent": "US Sassuolo Calcio",
+        "goalsFor": 0,
+        "goalsAgainst": 1,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-05T19:45:00Z",
+        "opponent": "SSC Napoli",
+        "goalsFor": 1,
+        "goalsAgainst": 0,
+        "result": "W"
+      },
+      {
+        "date": "2026-11-30T17:30:00Z",
+        "opponent": "Atalanta BC",
+        "goalsFor": 1,
+        "goalsAgainst": 2,
+        "result": "L"
+      },
+      {
+        "date": "2026-11-21T14:00:00Z",
+        "opponent": "SS Lazio",
+        "goalsFor": 0,
+        "goalsAgainst": 3,
+        "result": "L"
+      }
+    ],
+    "FC Internazionale Milano": [
+      {
+        "date": "2026-12-18T19:45:00Z",
+        "opponent": "US Lecce",
+        "goalsFor": 5,
+        "goalsAgainst": 1,
+        "result": "W"
+      },
+      {
+        "date": "2026-12-13T14:00:00Z",
+        "opponent": "Torino FC",
+        "goalsFor": 3,
+        "goalsAgainst": 3,
+        "result": "D"
+      },
+      {
+        "date": "2026-12-05T17:00:00Z",
+        "opponent": "Frosinone Calcio",
+        "goalsFor": 4,
+        "goalsAgainst": 4,
+        "result": "D"
+      },
+      {
+        "date": "2026-11-28T19:45:00Z",
+        "opponent": "Genoa CFC",
+        "goalsFor": 4,
+        "goalsAgainst": 0,
+        "result": "W"
+      },
+      {
+        "date": "2026-11-22T19:45:00Z",
+        "opponent": "Atalanta BC",
+        "goalsFor": 4,
+        "goalsAgainst": 4,
+        "result": "D"
+      }
+    ],
+    "FC Bayern München": [
+      {
+        "date": "2026-12-18T19:30:00Z",
+        "opponent": "SV Werder Bremen",
+        "goalsFor": 2,
+        "goalsAgainst": 0,
+        "result": "W"
+      },
+      {
+        "date": "2026-12-13T16:30:00Z",
+        "opponent": "TSG 1899 Hoffenheim",
+        "goalsFor": 1,
+        "goalsAgainst": 3,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-04T19:30:00Z",
+        "opponent": "SC Paderborn 07",
+        "goalsFor": 1,
+        "goalsAgainst": 0,
+        "result": "W"
+      },
+      {
+        "date": "2026-11-28T14:30:00Z",
+        "opponent": "Hamburger SV",
+        "goalsFor": 0,
+        "goalsAgainst": 0,
+        "result": "D"
+      },
+      {
+        "date": "2026-11-20T19:30:00Z",
+        "opponent": "1. FC Köln",
+        "goalsFor": 1,
+        "goalsAgainst": 1,
+        "result": "D"
+      }
+    ],
+    "SV Werder Bremen": [
+      {
+        "date": "2026-12-18T19:30:00Z",
+        "opponent": "FC Bayern München",
+        "goalsFor": 0,
+        "goalsAgainst": 2,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-13T18:30:00Z",
+        "opponent": "Bayer 04 Leverkusen",
+        "goalsFor": 0,
+        "goalsAgainst": 3,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-05T17:30:00Z",
+        "opponent": "Eintracht Frankfurt",
+        "goalsFor": 1,
+        "goalsAgainst": 2,
+        "result": "L"
+      },
+      {
+        "date": "2026-11-27T19:30:00Z",
+        "opponent": "Borussia Mönchengladbach",
+        "goalsFor": 3,
+        "goalsAgainst": 3,
+        "result": "D"
+      },
+      {
+        "date": "2026-11-22T16:30:00Z",
+        "opponent": "Hamburger SV",
+        "goalsFor": 4,
+        "goalsAgainst": 0,
+        "result": "W"
+      }
+    ],
+    "Frosinone Calcio": [
+      {
+        "date": "2026-12-18T17:30:00Z",
+        "opponent": "SS Lazio",
+        "goalsFor": 2,
+        "goalsAgainst": 6,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-11T19:45:00Z",
+        "opponent": "Udinese Calcio",
+        "goalsFor": 3,
+        "goalsAgainst": 2,
+        "result": "W"
+      },
+      {
+        "date": "2026-12-05T17:00:00Z",
+        "opponent": "FC Internazionale Milano",
+        "goalsFor": 4,
+        "goalsAgainst": 4,
+        "result": "D"
+      },
+      {
+        "date": "2026-11-28T14:00:00Z",
+        "opponent": "Parma Calcio 1913",
+        "goalsFor": 3,
+        "goalsAgainst": 0,
+        "result": "W"
+      },
+      {
+        "date": "2026-11-22T17:00:00Z",
+        "opponent": "AC Milan",
+        "goalsFor": 1,
+        "goalsAgainst": 5,
+        "result": "L"
+      }
+    ],
+    "SS Lazio": [
+      {
+        "date": "2026-12-18T17:30:00Z",
+        "opponent": "Frosinone Calcio",
+        "goalsFor": 6,
+        "goalsAgainst": 2,
+        "result": "W"
+      },
+      {
+        "date": "2026-12-13T11:30:00Z",
+        "opponent": "AS Roma",
+        "goalsFor": 2,
+        "goalsAgainst": 1,
+        "result": "W"
+      },
+      {
+        "date": "2026-12-06T14:00:00Z",
+        "opponent": "Atalanta BC",
+        "goalsFor": 2,
+        "goalsAgainst": 2,
+        "result": "D"
+      },
+      {
+        "date": "2026-11-28T17:00:00Z",
+        "opponent": "Torino FC",
+        "goalsFor": 2,
+        "goalsAgainst": 1,
+        "result": "W"
+      },
+      {
+        "date": "2026-11-21T14:00:00Z",
+        "opponent": "US Lecce",
+        "goalsFor": 3,
+        "goalsAgainst": 0,
         "result": "W"
       }
     ],
@@ -532,339 +2826,6 @@
         "result": "W"
       }
     ],
-    "Crystal Palace FC": [
-      {
-        "date": "2026-12-13T19:00:00Z",
-        "opponent": "Manchester United FC",
-        "goalsFor": 2,
-        "goalsAgainst": 1,
-        "result": "W"
-      },
-      {
-        "date": "2026-12-05T15:00:00Z",
-        "opponent": "Aston Villa FC",
-        "goalsFor": 3,
-        "goalsAgainst": 3,
-        "result": "D"
-      },
-      {
-        "date": "2026-12-02T19:30:00Z",
-        "opponent": "Chelsea FC",
-        "goalsFor": 1,
-        "goalsAgainst": 2,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-29T14:05:00Z",
-        "opponent": "Hull City AFC",
-        "goalsFor": 2,
-        "goalsAgainst": 3,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-21T15:00:00Z",
-        "opponent": "Coventry City FC",
-        "goalsFor": 2,
-        "goalsAgainst": 3,
-        "result": "L"
-      }
-    ],
-    "Manchester United FC": [
-      {
-        "date": "2026-12-13T19:00:00Z",
-        "opponent": "Crystal Palace FC",
-        "goalsFor": 1,
-        "goalsAgainst": 2,
-        "result": "L"
-      },
-      {
-        "date": "2026-12-05T16:35:00Z",
-        "opponent": "Coventry City FC",
-        "goalsFor": 3,
-        "goalsAgainst": 1,
-        "result": "W"
-      },
-      {
-        "date": "2026-12-02T20:15:00Z",
-        "opponent": "Newcastle United FC",
-        "goalsFor": 1,
-        "goalsAgainst": 2,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-28T15:00:00Z",
-        "opponent": "Brentford FC",
-        "goalsFor": 0,
-        "goalsAgainst": 4,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-22T16:30:00Z",
-        "opponent": "Liverpool FC",
-        "goalsFor": 0,
-        "goalsAgainst": 4,
-        "result": "L"
-      }
-    ],
-    "SV Werder Bremen": [
-      {
-        "date": "2026-12-13T18:30:00Z",
-        "opponent": "Bayer 04 Leverkusen",
-        "goalsFor": 0,
-        "goalsAgainst": 3,
-        "result": "L"
-      },
-      {
-        "date": "2026-12-05T17:30:00Z",
-        "opponent": "Eintracht Frankfurt",
-        "goalsFor": 1,
-        "goalsAgainst": 2,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-27T19:30:00Z",
-        "opponent": "Borussia Mönchengladbach",
-        "goalsFor": 3,
-        "goalsAgainst": 3,
-        "result": "D"
-      },
-      {
-        "date": "2026-11-22T16:30:00Z",
-        "opponent": "Hamburger SV",
-        "goalsFor": 4,
-        "goalsAgainst": 0,
-        "result": "W"
-      },
-      {
-        "date": "2026-11-07T17:30:00Z",
-        "opponent": "VfB Stuttgart",
-        "goalsFor": 0,
-        "goalsAgainst": 1,
-        "result": "L"
-      }
-    ],
-    "Bayer 04 Leverkusen": [
-      {
-        "date": "2026-12-13T18:30:00Z",
-        "opponent": "SV Werder Bremen",
-        "goalsFor": 3,
-        "goalsAgainst": 0,
-        "result": "W"
-      },
-      {
-        "date": "2026-12-05T14:30:00Z",
-        "opponent": "Borussia Mönchengladbach",
-        "goalsFor": 3,
-        "goalsAgainst": 1,
-        "result": "W"
-      },
-      {
-        "date": "2026-11-29T18:30:00Z",
-        "opponent": "Borussia Dortmund",
-        "goalsFor": 2,
-        "goalsAgainst": 1,
-        "result": "W"
-      },
-      {
-        "date": "2026-11-21T14:30:00Z",
-        "opponent": "SC Paderborn 07",
-        "goalsFor": 4,
-        "goalsAgainst": 0,
-        "result": "W"
-      },
-      {
-        "date": "2026-11-08T14:30:00Z",
-        "opponent": "1. FC Köln",
-        "goalsFor": 2,
-        "goalsAgainst": 1,
-        "result": "W"
-      }
-    ],
-    "Real Sociedad de Fútbol": [
-      {
-        "date": "2026-12-13T17:30:00Z",
-        "opponent": "Getafe CF",
-        "goalsFor": 2,
-        "goalsAgainst": 0,
-        "result": "W"
-      },
-      {
-        "date": "2026-12-05T17:30:00Z",
-        "opponent": "Villarreal CF",
-        "goalsFor": 1,
-        "goalsAgainst": 3,
-        "result": "L"
-      },
-      {
-        "date": "2026-12-02T18:00:00Z",
-        "opponent": "Real Madrid CF",
-        "goalsFor": 0,
-        "goalsAgainst": 4,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-29T20:00:00Z",
-        "opponent": "Sevilla FC",
-        "goalsFor": 2,
-        "goalsAgainst": 4,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-22T15:15:00Z",
-        "opponent": "Real Racing Club de Santander",
-        "goalsFor": 2,
-        "goalsAgainst": 3,
-        "result": "L"
-      }
-    ],
-    "Getafe CF": [
-      {
-        "date": "2026-12-13T17:30:00Z",
-        "opponent": "Real Sociedad de Fútbol",
-        "goalsFor": 0,
-        "goalsAgainst": 2,
-        "result": "L"
-      },
-      {
-        "date": "2026-12-06T17:30:00Z",
-        "opponent": "Valencia CF",
-        "goalsFor": 0,
-        "goalsAgainst": 3,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-30T20:00:00Z",
-        "opponent": "RCD Espanyol de Barcelona",
-        "goalsFor": 0,
-        "goalsAgainst": 0,
-        "result": "D"
-      },
-      {
-        "date": "2026-11-22T20:00:00Z",
-        "opponent": "Club Atlético de Madrid",
-        "goalsFor": 0,
-        "goalsAgainst": 3,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-08T17:30:00Z",
-        "opponent": "Villarreal CF",
-        "goalsFor": 0,
-        "goalsAgainst": 2,
-        "result": "L"
-      }
-    ],
-    "Parma Calcio 1913": [
-      {
-        "date": "2026-12-13T17:00:00Z",
-        "opponent": "ACF Fiorentina",
-        "goalsFor": 1,
-        "goalsAgainst": 0,
-        "result": "W"
-      },
-      {
-        "date": "2026-12-06T19:45:00Z",
-        "opponent": "AC Milan",
-        "goalsFor": 0,
-        "goalsAgainst": 1,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-28T14:00:00Z",
-        "opponent": "Frosinone Calcio",
-        "goalsFor": 0,
-        "goalsAgainst": 3,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-21T17:00:00Z",
-        "opponent": "AS Roma",
-        "goalsFor": 1,
-        "goalsAgainst": 5,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-07T17:00:00Z",
-        "opponent": "Bologna FC 1909",
-        "goalsFor": 1,
-        "goalsAgainst": 2,
-        "result": "L"
-      }
-    ],
-    "ACF Fiorentina": [
-      {
-        "date": "2026-12-13T17:00:00Z",
-        "opponent": "Parma Calcio 1913",
-        "goalsFor": 0,
-        "goalsAgainst": 1,
-        "result": "L"
-      },
-      {
-        "date": "2026-12-07T19:45:00Z",
-        "opponent": "Cagliari Calcio",
-        "goalsFor": 3,
-        "goalsAgainst": 1,
-        "result": "W"
-      },
-      {
-        "date": "2026-11-29T11:30:00Z",
-        "opponent": "Udinese Calcio",
-        "goalsFor": 0,
-        "goalsAgainst": 1,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-23T19:45:00Z",
-        "opponent": "AC Monza",
-        "goalsFor": 0,
-        "goalsAgainst": 3,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-08T19:45:00Z",
-        "opponent": "Juventus FC",
-        "goalsFor": 2,
-        "goalsAgainst": 2,
-        "result": "D"
-      }
-    ],
-    "Coventry City FC": [
-      {
-        "date": "2026-12-13T16:30:00Z",
-        "opponent": "Aston Villa FC",
-        "goalsFor": 0,
-        "goalsAgainst": 6,
-        "result": "L"
-      },
-      {
-        "date": "2026-12-05T16:35:00Z",
-        "opponent": "Manchester United FC",
-        "goalsFor": 1,
-        "goalsAgainst": 3,
-        "result": "L"
-      },
-      {
-        "date": "2026-12-01T20:00:00Z",
-        "opponent": "Ipswich Town FC",
-        "goalsFor": 2,
-        "goalsAgainst": 0,
-        "result": "W"
-      },
-      {
-        "date": "2026-11-28T15:00:00Z",
-        "opponent": "Leeds United FC",
-        "goalsFor": 0,
-        "goalsAgainst": 3,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-21T15:00:00Z",
-        "opponent": "Crystal Palace FC",
-        "goalsFor": 3,
-        "goalsAgainst": 2,
-        "result": "W"
-      }
-    ],
     "Aston Villa FC": [
       {
         "date": "2026-12-13T16:30:00Z",
@@ -900,80 +2861,6 @@
         "goalsFor": 0,
         "goalsAgainst": 0,
         "result": "D"
-      }
-    ],
-    "TSG 1899 Hoffenheim": [
-      {
-        "date": "2026-12-13T16:30:00Z",
-        "opponent": "FC Bayern München",
-        "goalsFor": 3,
-        "goalsAgainst": 1,
-        "result": "W"
-      },
-      {
-        "date": "2026-12-05T14:30:00Z",
-        "opponent": "SC Freiburg",
-        "goalsFor": 1,
-        "goalsAgainst": 1,
-        "result": "D"
-      },
-      {
-        "date": "2026-11-29T16:30:00Z",
-        "opponent": "FC Augsburg",
-        "goalsFor": 0,
-        "goalsAgainst": 4,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-21T14:30:00Z",
-        "opponent": "Eintracht Frankfurt",
-        "goalsFor": 0,
-        "goalsAgainst": 1,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-08T18:30:00Z",
-        "opponent": "FC Schalke 04",
-        "goalsFor": 2,
-        "goalsAgainst": 1,
-        "result": "W"
-      }
-    ],
-    "FC Bayern München": [
-      {
-        "date": "2026-12-13T16:30:00Z",
-        "opponent": "TSG 1899 Hoffenheim",
-        "goalsFor": 1,
-        "goalsAgainst": 3,
-        "result": "L"
-      },
-      {
-        "date": "2026-12-04T19:30:00Z",
-        "opponent": "SC Paderborn 07",
-        "goalsFor": 1,
-        "goalsAgainst": 0,
-        "result": "W"
-      },
-      {
-        "date": "2026-11-28T14:30:00Z",
-        "opponent": "Hamburger SV",
-        "goalsFor": 0,
-        "goalsAgainst": 0,
-        "result": "D"
-      },
-      {
-        "date": "2026-11-20T19:30:00Z",
-        "opponent": "1. FC Köln",
-        "goalsFor": 1,
-        "goalsAgainst": 1,
-        "result": "D"
-      },
-      {
-        "date": "2026-11-07T14:30:00Z",
-        "opponent": "1. FSV Mainz 05",
-        "goalsFor": 2,
-        "goalsAgainst": 1,
-        "result": "W"
       }
     ],
     "Stade Rennais FC 1901": [
@@ -1050,43 +2937,6 @@
         "result": "D"
       }
     ],
-    "RC Deportivo La Coruña": [
-      {
-        "date": "2026-12-13T15:15:00Z",
-        "opponent": "Athletic Club",
-        "goalsFor": 1,
-        "goalsAgainst": 1,
-        "result": "D"
-      },
-      {
-        "date": "2026-12-05T13:00:00Z",
-        "opponent": "Real Racing Club de Santander",
-        "goalsFor": 2,
-        "goalsAgainst": 1,
-        "result": "W"
-      },
-      {
-        "date": "2026-11-29T15:15:00Z",
-        "opponent": "FC Barcelona",
-        "goalsFor": 1,
-        "goalsAgainst": 5,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-21T13:00:00Z",
-        "opponent": "Deportivo Alavés",
-        "goalsFor": 1,
-        "goalsAgainst": 3,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-07T15:15:00Z",
-        "opponent": "RCD Espanyol de Barcelona",
-        "goalsFor": 0,
-        "goalsAgainst": 0,
-        "result": "D"
-      }
-    ],
     "Athletic Club": [
       {
         "date": "2026-12-13T15:15:00Z",
@@ -1122,376 +2972,6 @@
         "goalsFor": 0,
         "goalsAgainst": 1,
         "result": "L"
-      }
-    ],
-    "1. FSV Mainz 05": [
-      {
-        "date": "2026-12-13T14:30:00Z",
-        "opponent": "SC Freiburg",
-        "goalsFor": 1,
-        "goalsAgainst": 4,
-        "result": "L"
-      },
-      {
-        "date": "2026-12-05T14:30:00Z",
-        "opponent": "RB Leipzig",
-        "goalsFor": 3,
-        "goalsAgainst": 1,
-        "result": "W"
-      },
-      {
-        "date": "2026-11-28T14:30:00Z",
-        "opponent": "1. FC Union Berlin",
-        "goalsFor": 2,
-        "goalsAgainst": 1,
-        "result": "W"
-      },
-      {
-        "date": "2026-11-22T14:30:00Z",
-        "opponent": "FC Augsburg",
-        "goalsFor": 1,
-        "goalsAgainst": 3,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-07T14:30:00Z",
-        "opponent": "FC Bayern München",
-        "goalsFor": 1,
-        "goalsAgainst": 2,
-        "result": "L"
-      }
-    ],
-    "SC Freiburg": [
-      {
-        "date": "2026-12-13T14:30:00Z",
-        "opponent": "1. FSV Mainz 05",
-        "goalsFor": 4,
-        "goalsAgainst": 1,
-        "result": "W"
-      },
-      {
-        "date": "2026-12-05T14:30:00Z",
-        "opponent": "TSG 1899 Hoffenheim",
-        "goalsFor": 1,
-        "goalsAgainst": 1,
-        "result": "D"
-      },
-      {
-        "date": "2026-11-29T14:30:00Z",
-        "opponent": "RB Leipzig",
-        "goalsFor": 2,
-        "goalsAgainst": 2,
-        "result": "D"
-      },
-      {
-        "date": "2026-11-21T14:30:00Z",
-        "opponent": "SV 07 Elversberg",
-        "goalsFor": 1,
-        "goalsAgainst": 0,
-        "result": "W"
-      },
-      {
-        "date": "2026-11-08T16:30:00Z",
-        "opponent": "1. FC Union Berlin",
-        "goalsFor": 2,
-        "goalsAgainst": 0,
-        "result": "W"
-      }
-    ],
-    "Sunderland AFC": [
-      {
-        "date": "2026-12-13T14:00:00Z",
-        "opponent": "Nottingham Forest FC",
-        "goalsFor": 2,
-        "goalsAgainst": 2,
-        "result": "D"
-      },
-      {
-        "date": "2026-12-06T14:00:00Z",
-        "opponent": "Newcastle United FC",
-        "goalsFor": 1,
-        "goalsAgainst": 0,
-        "result": "W"
-      },
-      {
-        "date": "2026-12-02T19:30:00Z",
-        "opponent": "Liverpool FC",
-        "goalsFor": 1,
-        "goalsAgainst": 2,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-29T14:05:00Z",
-        "opponent": "Tottenham Hotspur FC",
-        "goalsFor": 0,
-        "goalsAgainst": 2,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-21T15:00:00Z",
-        "opponent": "Aston Villa FC",
-        "goalsFor": 0,
-        "goalsAgainst": 0,
-        "result": "D"
-      }
-    ],
-    "Nottingham Forest FC": [
-      {
-        "date": "2026-12-13T14:00:00Z",
-        "opponent": "Sunderland AFC",
-        "goalsFor": 2,
-        "goalsAgainst": 2,
-        "result": "D"
-      },
-      {
-        "date": "2026-12-05T17:30:00Z",
-        "opponent": "Brighton & Hove Albion FC",
-        "goalsFor": 0,
-        "goalsAgainst": 0,
-        "result": "D"
-      },
-      {
-        "date": "2026-12-02T19:30:00Z",
-        "opponent": "Hull City AFC",
-        "goalsFor": 1,
-        "goalsAgainst": 1,
-        "result": "D"
-      },
-      {
-        "date": "2026-11-27T20:00:00Z",
-        "opponent": "Chelsea FC",
-        "goalsFor": 3,
-        "goalsAgainst": 2,
-        "result": "W"
-      },
-      {
-        "date": "2026-11-21T15:00:00Z",
-        "opponent": "AFC Bournemouth",
-        "goalsFor": 0,
-        "goalsAgainst": 2,
-        "result": "L"
-      }
-    ],
-    "Brighton & Hove Albion FC": [
-      {
-        "date": "2026-12-13T14:00:00Z",
-        "opponent": "Everton FC",
-        "goalsFor": 2,
-        "goalsAgainst": 1,
-        "result": "W"
-      },
-      {
-        "date": "2026-12-05T17:30:00Z",
-        "opponent": "Nottingham Forest FC",
-        "goalsFor": 0,
-        "goalsAgainst": 0,
-        "result": "D"
-      },
-      {
-        "date": "2026-12-02T20:15:00Z",
-        "opponent": "AFC Bournemouth",
-        "goalsFor": 0,
-        "goalsAgainst": 0,
-        "result": "D"
-      },
-      {
-        "date": "2026-11-29T14:05:00Z",
-        "opponent": "Newcastle United FC",
-        "goalsFor": 0,
-        "goalsAgainst": 1,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-22T14:00:00Z",
-        "opponent": "Hull City AFC",
-        "goalsFor": 0,
-        "goalsAgainst": 2,
-        "result": "L"
-      }
-    ],
-    "Everton FC": [
-      {
-        "date": "2026-12-13T14:00:00Z",
-        "opponent": "Brighton & Hove Albion FC",
-        "goalsFor": 1,
-        "goalsAgainst": 2,
-        "result": "L"
-      },
-      {
-        "date": "2026-12-06T14:00:00Z",
-        "opponent": "Fulham FC",
-        "goalsFor": 2,
-        "goalsAgainst": 2,
-        "result": "D"
-      },
-      {
-        "date": "2026-12-02T20:15:00Z",
-        "opponent": "Aston Villa FC",
-        "goalsFor": 1,
-        "goalsAgainst": 2,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-29T12:00:00Z",
-        "opponent": "Liverpool FC",
-        "goalsFor": 1,
-        "goalsAgainst": 1,
-        "result": "D"
-      },
-      {
-        "date": "2026-11-23T20:00:00Z",
-        "opponent": "Brentford FC",
-        "goalsFor": 0,
-        "goalsAgainst": 4,
-        "result": "L"
-      }
-    ],
-    "Arsenal FC": [
-      {
-        "date": "2026-12-13T14:00:00Z",
-        "opponent": "AFC Bournemouth",
-        "goalsFor": 4,
-        "goalsAgainst": 1,
-        "result": "W"
-      },
-      {
-        "date": "2026-12-06T16:30:00Z",
-        "opponent": "Tottenham Hotspur FC",
-        "goalsFor": 1,
-        "goalsAgainst": 1,
-        "result": "D"
-      },
-      {
-        "date": "2026-12-02T20:15:00Z",
-        "opponent": "Brentford FC",
-        "goalsFor": 1,
-        "goalsAgainst": 1,
-        "result": "D"
-      },
-      {
-        "date": "2026-11-29T16:30:00Z",
-        "opponent": "Manchester City FC",
-        "goalsFor": 2,
-        "goalsAgainst": 2,
-        "result": "D"
-      },
-      {
-        "date": "2026-11-21T17:30:00Z",
-        "opponent": "Newcastle United FC",
-        "goalsFor": 2,
-        "goalsAgainst": 2,
-        "result": "D"
-      }
-    ],
-    "AFC Bournemouth": [
-      {
-        "date": "2026-12-13T14:00:00Z",
-        "opponent": "Arsenal FC",
-        "goalsFor": 1,
-        "goalsAgainst": 4,
-        "result": "L"
-      },
-      {
-        "date": "2026-12-05T15:00:00Z",
-        "opponent": "Hull City AFC",
-        "goalsFor": 0,
-        "goalsAgainst": 2,
-        "result": "L"
-      },
-      {
-        "date": "2026-12-02T20:15:00Z",
-        "opponent": "Brighton & Hove Albion FC",
-        "goalsFor": 0,
-        "goalsAgainst": 0,
-        "result": "D"
-      },
-      {
-        "date": "2026-11-29T14:05:00Z",
-        "opponent": "Fulham FC",
-        "goalsFor": 2,
-        "goalsAgainst": 1,
-        "result": "W"
-      },
-      {
-        "date": "2026-11-21T15:00:00Z",
-        "opponent": "Nottingham Forest FC",
-        "goalsFor": 2,
-        "goalsAgainst": 0,
-        "result": "W"
-      }
-    ],
-    "FC Internazionale Milano": [
-      {
-        "date": "2026-12-13T14:00:00Z",
-        "opponent": "Torino FC",
-        "goalsFor": 3,
-        "goalsAgainst": 3,
-        "result": "D"
-      },
-      {
-        "date": "2026-12-05T17:00:00Z",
-        "opponent": "Frosinone Calcio",
-        "goalsFor": 4,
-        "goalsAgainst": 4,
-        "result": "D"
-      },
-      {
-        "date": "2026-11-28T19:45:00Z",
-        "opponent": "Genoa CFC",
-        "goalsFor": 4,
-        "goalsAgainst": 0,
-        "result": "W"
-      },
-      {
-        "date": "2026-11-22T19:45:00Z",
-        "opponent": "Atalanta BC",
-        "goalsFor": 4,
-        "goalsAgainst": 4,
-        "result": "D"
-      },
-      {
-        "date": "2026-11-08T17:00:00Z",
-        "opponent": "Como 1907",
-        "goalsFor": 2,
-        "goalsAgainst": 0,
-        "result": "W"
-      }
-    ],
-    "Torino FC": [
-      {
-        "date": "2026-12-13T14:00:00Z",
-        "opponent": "FC Internazionale Milano",
-        "goalsFor": 3,
-        "goalsAgainst": 3,
-        "result": "D"
-      },
-      {
-        "date": "2026-12-06T11:30:00Z",
-        "opponent": "Genoa CFC",
-        "goalsFor": 2,
-        "goalsAgainst": 2,
-        "result": "D"
-      },
-      {
-        "date": "2026-11-28T17:00:00Z",
-        "opponent": "SS Lazio",
-        "goalsFor": 1,
-        "goalsAgainst": 2,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-21T19:45:00Z",
-        "opponent": "SSC Napoli",
-        "goalsFor": 0,
-        "goalsAgainst": 1,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-07T14:00:00Z",
-        "opponent": "US Lecce",
-        "goalsFor": 1,
-        "goalsAgainst": 1,
-        "result": "D"
       }
     ],
     "FC Lorient": [
@@ -1568,154 +3048,6 @@
         "result": "W"
       }
     ],
-    "Club Atlético de Madrid": [
-      {
-        "date": "2026-12-13T13:00:00Z",
-        "opponent": "Valencia CF",
-        "goalsFor": 2,
-        "goalsAgainst": 2,
-        "result": "D"
-      },
-      {
-        "date": "2026-12-06T20:00:00Z",
-        "opponent": "Real Betis Balompié",
-        "goalsFor": 5,
-        "goalsAgainst": 6,
-        "result": "L"
-      },
-      {
-        "date": "2026-12-02T20:30:00Z",
-        "opponent": "FC Barcelona",
-        "goalsFor": 1,
-        "goalsAgainst": 2,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-28T17:30:00Z",
-        "opponent": "Elche CF",
-        "goalsFor": 3,
-        "goalsAgainst": 2,
-        "result": "W"
-      },
-      {
-        "date": "2026-11-22T20:00:00Z",
-        "opponent": "Getafe CF",
-        "goalsFor": 3,
-        "goalsAgainst": 0,
-        "result": "W"
-      }
-    ],
-    "Valencia CF": [
-      {
-        "date": "2026-12-13T13:00:00Z",
-        "opponent": "Club Atlético de Madrid",
-        "goalsFor": 2,
-        "goalsAgainst": 2,
-        "result": "D"
-      },
-      {
-        "date": "2026-12-06T17:30:00Z",
-        "opponent": "Getafe CF",
-        "goalsFor": 3,
-        "goalsAgainst": 0,
-        "result": "W"
-      },
-      {
-        "date": "2026-11-29T13:00:00Z",
-        "opponent": "CA Osasuna",
-        "goalsFor": 1,
-        "goalsAgainst": 1,
-        "result": "D"
-      },
-      {
-        "date": "2026-11-21T15:15:00Z",
-        "opponent": "Rayo Vallecano de Madrid",
-        "goalsFor": 1,
-        "goalsAgainst": 0,
-        "result": "W"
-      },
-      {
-        "date": "2026-11-07T20:00:00Z",
-        "opponent": "Real Madrid CF",
-        "goalsFor": 0,
-        "goalsAgainst": 3,
-        "result": "L"
-      }
-    ],
-    "SS Lazio": [
-      {
-        "date": "2026-12-13T11:30:00Z",
-        "opponent": "AS Roma",
-        "goalsFor": 2,
-        "goalsAgainst": 1,
-        "result": "W"
-      },
-      {
-        "date": "2026-12-06T14:00:00Z",
-        "opponent": "Atalanta BC",
-        "goalsFor": 2,
-        "goalsAgainst": 2,
-        "result": "D"
-      },
-      {
-        "date": "2026-11-28T17:00:00Z",
-        "opponent": "Torino FC",
-        "goalsFor": 2,
-        "goalsAgainst": 1,
-        "result": "W"
-      },
-      {
-        "date": "2026-11-21T14:00:00Z",
-        "opponent": "US Lecce",
-        "goalsFor": 3,
-        "goalsAgainst": 0,
-        "result": "W"
-      },
-      {
-        "date": "2026-11-08T11:30:00Z",
-        "opponent": "SSC Napoli",
-        "goalsFor": 1,
-        "goalsAgainst": 1,
-        "result": "D"
-      }
-    ],
-    "AS Roma": [
-      {
-        "date": "2026-12-13T11:30:00Z",
-        "opponent": "SS Lazio",
-        "goalsFor": 1,
-        "goalsAgainst": 2,
-        "result": "L"
-      },
-      {
-        "date": "2026-12-04T19:45:00Z",
-        "opponent": "Bologna FC 1909",
-        "goalsFor": 0,
-        "goalsAgainst": 1,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-29T17:00:00Z",
-        "opponent": "AC Monza",
-        "goalsFor": 4,
-        "goalsAgainst": 0,
-        "result": "W"
-      },
-      {
-        "date": "2026-11-21T17:00:00Z",
-        "opponent": "Parma Calcio 1913",
-        "goalsFor": 5,
-        "goalsAgainst": 1,
-        "result": "W"
-      },
-      {
-        "date": "2026-11-07T19:45:00Z",
-        "opponent": "US Sassuolo Calcio",
-        "goalsFor": 3,
-        "goalsAgainst": 0,
-        "result": "W"
-      }
-    ],
     "Real Betis Balompié": [
       {
         "date": "2026-12-12T20:00:00Z",
@@ -1750,117 +3082,6 @@
         "opponent": "Elche CF",
         "goalsFor": 2,
         "goalsAgainst": 0,
-        "result": "W"
-      }
-    ],
-    "Real Racing Club de Santander": [
-      {
-        "date": "2026-12-12T20:00:00Z",
-        "opponent": "Real Betis Balompié",
-        "goalsFor": 1,
-        "goalsAgainst": 1,
-        "result": "D"
-      },
-      {
-        "date": "2026-12-05T13:00:00Z",
-        "opponent": "RC Deportivo La Coruña",
-        "goalsFor": 1,
-        "goalsAgainst": 2,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-27T20:00:00Z",
-        "opponent": "Levante UD",
-        "goalsFor": 3,
-        "goalsAgainst": 1,
-        "result": "W"
-      },
-      {
-        "date": "2026-11-22T15:15:00Z",
-        "opponent": "Real Sociedad de Fútbol",
-        "goalsFor": 3,
-        "goalsAgainst": 2,
-        "result": "W"
-      },
-      {
-        "date": "2026-11-07T13:00:00Z",
-        "opponent": "Málaga CF",
-        "goalsFor": 2,
-        "goalsAgainst": 1,
-        "result": "W"
-      }
-    ],
-    "Como 1907": [
-      {
-        "date": "2026-12-12T19:45:00Z",
-        "opponent": "Bologna FC 1909",
-        "goalsFor": 2,
-        "goalsAgainst": 1,
-        "result": "W"
-      },
-      {
-        "date": "2026-12-05T14:00:00Z",
-        "opponent": "AC Monza",
-        "goalsFor": 0,
-        "goalsAgainst": 2,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-29T19:45:00Z",
-        "opponent": "Juventus FC",
-        "goalsFor": 3,
-        "goalsAgainst": 0,
-        "result": "W"
-      },
-      {
-        "date": "2026-11-21T14:00:00Z",
-        "opponent": "Cagliari Calcio",
-        "goalsFor": 2,
-        "goalsAgainst": 0,
-        "result": "W"
-      },
-      {
-        "date": "2026-11-08T17:00:00Z",
-        "opponent": "FC Internazionale Milano",
-        "goalsFor": 0,
-        "goalsAgainst": 2,
-        "result": "L"
-      }
-    ],
-    "Bologna FC 1909": [
-      {
-        "date": "2026-12-12T19:45:00Z",
-        "opponent": "Como 1907",
-        "goalsFor": 1,
-        "goalsAgainst": 2,
-        "result": "L"
-      },
-      {
-        "date": "2026-12-04T19:45:00Z",
-        "opponent": "AS Roma",
-        "goalsFor": 1,
-        "goalsAgainst": 0,
-        "result": "W"
-      },
-      {
-        "date": "2026-11-27T19:45:00Z",
-        "opponent": "Venezia FC",
-        "goalsFor": 0,
-        "goalsAgainst": 0,
-        "result": "D"
-      },
-      {
-        "date": "2026-11-22T14:00:00Z",
-        "opponent": "Udinese Calcio",
-        "goalsFor": 1,
-        "goalsAgainst": 1,
-        "result": "D"
-      },
-      {
-        "date": "2026-11-07T17:00:00Z",
-        "opponent": "Parma Calcio 1913",
-        "goalsFor": 2,
-        "goalsAgainst": 1,
         "result": "W"
       }
     ],
@@ -2160,43 +3381,6 @@
         "result": "D"
       }
     ],
-    "Manchester City FC": [
-      {
-        "date": "2026-12-12T17:30:00Z",
-        "opponent": "Chelsea FC",
-        "goalsFor": 3,
-        "goalsAgainst": 3,
-        "result": "D"
-      },
-      {
-        "date": "2026-12-05T20:00:00Z",
-        "opponent": "Brentford FC",
-        "goalsFor": 1,
-        "goalsAgainst": 1,
-        "result": "D"
-      },
-      {
-        "date": "2026-12-02T19:30:00Z",
-        "opponent": "Leeds United FC",
-        "goalsFor": 2,
-        "goalsAgainst": 0,
-        "result": "W"
-      },
-      {
-        "date": "2026-11-29T16:30:00Z",
-        "opponent": "Arsenal FC",
-        "goalsFor": 2,
-        "goalsAgainst": 2,
-        "result": "D"
-      },
-      {
-        "date": "2026-11-21T12:30:00Z",
-        "opponent": "Fulham FC",
-        "goalsFor": 1,
-        "goalsAgainst": 1,
-        "result": "D"
-      }
-    ],
     "Chelsea FC": [
       {
         "date": "2026-12-12T17:30:00Z",
@@ -2231,228 +3415,6 @@
         "opponent": "Leeds United FC",
         "goalsFor": 1,
         "goalsAgainst": 4,
-        "result": "L"
-      }
-    ],
-    "Málaga CF": [
-      {
-        "date": "2026-12-12T17:30:00Z",
-        "opponent": "FC Barcelona",
-        "goalsFor": 0,
-        "goalsAgainst": 6,
-        "result": "L"
-      },
-      {
-        "date": "2026-12-07T20:00:00Z",
-        "opponent": "Sevilla FC",
-        "goalsFor": 1,
-        "goalsAgainst": 6,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-28T15:15:00Z",
-        "opponent": "Athletic Club",
-        "goalsFor": 3,
-        "goalsAgainst": 4,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-22T17:30:00Z",
-        "opponent": "CA Osasuna",
-        "goalsFor": 0,
-        "goalsAgainst": 1,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-07T13:00:00Z",
-        "opponent": "Real Racing Club de Santander",
-        "goalsFor": 1,
-        "goalsAgainst": 2,
-        "result": "L"
-      }
-    ],
-    "FC Barcelona": [
-      {
-        "date": "2026-12-12T17:30:00Z",
-        "opponent": "Málaga CF",
-        "goalsFor": 6,
-        "goalsAgainst": 0,
-        "result": "W"
-      },
-      {
-        "date": "2026-12-05T20:00:00Z",
-        "opponent": "RC Celta de Vigo",
-        "goalsFor": 4,
-        "goalsAgainst": 1,
-        "result": "W"
-      },
-      {
-        "date": "2026-12-02T20:30:00Z",
-        "opponent": "Club Atlético de Madrid",
-        "goalsFor": 2,
-        "goalsAgainst": 1,
-        "result": "W"
-      },
-      {
-        "date": "2026-11-29T15:15:00Z",
-        "opponent": "RC Deportivo La Coruña",
-        "goalsFor": 5,
-        "goalsAgainst": 1,
-        "result": "W"
-      },
-      {
-        "date": "2026-11-22T13:00:00Z",
-        "opponent": "Villarreal CF",
-        "goalsFor": 3,
-        "goalsAgainst": 2,
-        "result": "W"
-      }
-    ],
-    "Borussia Mönchengladbach": [
-      {
-        "date": "2026-12-12T17:30:00Z",
-        "opponent": "Eintracht Frankfurt",
-        "goalsFor": 2,
-        "goalsAgainst": 2,
-        "result": "D"
-      },
-      {
-        "date": "2026-12-05T14:30:00Z",
-        "opponent": "Bayer 04 Leverkusen",
-        "goalsFor": 1,
-        "goalsAgainst": 3,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-27T19:30:00Z",
-        "opponent": "SV Werder Bremen",
-        "goalsFor": 3,
-        "goalsAgainst": 3,
-        "result": "D"
-      },
-      {
-        "date": "2026-11-21T14:30:00Z",
-        "opponent": "Borussia Dortmund",
-        "goalsFor": 0,
-        "goalsAgainst": 1,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-06T19:30:00Z",
-        "opponent": "Hamburger SV",
-        "goalsFor": 1,
-        "goalsAgainst": 3,
-        "result": "L"
-      }
-    ],
-    "Eintracht Frankfurt": [
-      {
-        "date": "2026-12-12T17:30:00Z",
-        "opponent": "Borussia Mönchengladbach",
-        "goalsFor": 2,
-        "goalsAgainst": 2,
-        "result": "D"
-      },
-      {
-        "date": "2026-12-05T17:30:00Z",
-        "opponent": "SV Werder Bremen",
-        "goalsFor": 2,
-        "goalsAgainst": 1,
-        "result": "W"
-      },
-      {
-        "date": "2026-11-28T17:30:00Z",
-        "opponent": "VfB Stuttgart",
-        "goalsFor": 2,
-        "goalsAgainst": 2,
-        "result": "D"
-      },
-      {
-        "date": "2026-11-21T14:30:00Z",
-        "opponent": "TSG 1899 Hoffenheim",
-        "goalsFor": 1,
-        "goalsAgainst": 0,
-        "result": "W"
-      },
-      {
-        "date": "2026-11-07T14:30:00Z",
-        "opponent": "SC Paderborn 07",
-        "goalsFor": 2,
-        "goalsAgainst": 2,
-        "result": "D"
-      }
-    ],
-    "US Lecce": [
-      {
-        "date": "2026-12-12T17:00:00Z",
-        "opponent": "US Sassuolo Calcio",
-        "goalsFor": 0,
-        "goalsAgainst": 1,
-        "result": "L"
-      },
-      {
-        "date": "2026-12-05T19:45:00Z",
-        "opponent": "SSC Napoli",
-        "goalsFor": 1,
-        "goalsAgainst": 0,
-        "result": "W"
-      },
-      {
-        "date": "2026-11-30T17:30:00Z",
-        "opponent": "Atalanta BC",
-        "goalsFor": 1,
-        "goalsAgainst": 2,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-21T14:00:00Z",
-        "opponent": "SS Lazio",
-        "goalsFor": 0,
-        "goalsAgainst": 3,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-07T14:00:00Z",
-        "opponent": "Torino FC",
-        "goalsFor": 1,
-        "goalsAgainst": 1,
-        "result": "D"
-      }
-    ],
-    "US Sassuolo Calcio": [
-      {
-        "date": "2026-12-12T17:00:00Z",
-        "opponent": "US Lecce",
-        "goalsFor": 1,
-        "goalsAgainst": 0,
-        "result": "W"
-      },
-      {
-        "date": "2026-12-07T17:30:00Z",
-        "opponent": "Venezia FC",
-        "goalsFor": 1,
-        "goalsAgainst": 2,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-29T14:00:00Z",
-        "opponent": "SSC Napoli",
-        "goalsFor": 0,
-        "goalsAgainst": 0,
-        "result": "D"
-      },
-      {
-        "date": "2026-11-22T14:00:00Z",
-        "opponent": "Genoa CFC",
-        "goalsFor": 0,
-        "goalsAgainst": 2,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-07T19:45:00Z",
-        "opponent": "AS Roma",
-        "goalsFor": 0,
-        "goalsAgainst": 3,
         "result": "L"
       }
     ],
@@ -2530,894 +3492,6 @@
         "result": "W"
       }
     ],
-    "Villarreal CF": [
-      {
-        "date": "2026-12-12T15:15:00Z",
-        "opponent": "Rayo Vallecano de Madrid",
-        "goalsFor": 2,
-        "goalsAgainst": 0,
-        "result": "W"
-      },
-      {
-        "date": "2026-12-05T17:30:00Z",
-        "opponent": "Real Sociedad de Fútbol",
-        "goalsFor": 3,
-        "goalsAgainst": 1,
-        "result": "W"
-      },
-      {
-        "date": "2026-11-29T17:30:00Z",
-        "opponent": "RC Celta de Vigo",
-        "goalsFor": 2,
-        "goalsAgainst": 1,
-        "result": "W"
-      },
-      {
-        "date": "2026-11-22T13:00:00Z",
-        "opponent": "FC Barcelona",
-        "goalsFor": 2,
-        "goalsAgainst": 3,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-08T17:30:00Z",
-        "opponent": "Getafe CF",
-        "goalsFor": 2,
-        "goalsAgainst": 0,
-        "result": "W"
-      }
-    ],
-    "Rayo Vallecano de Madrid": [
-      {
-        "date": "2026-12-12T15:15:00Z",
-        "opponent": "Villarreal CF",
-        "goalsFor": 0,
-        "goalsAgainst": 2,
-        "result": "L"
-      },
-      {
-        "date": "2026-12-09T19:00:00Z",
-        "opponent": "Athletic Club",
-        "goalsFor": 0,
-        "goalsAgainst": 5,
-        "result": "L"
-      },
-      {
-        "date": "2026-12-05T15:15:00Z",
-        "opponent": "Levante UD",
-        "goalsFor": 2,
-        "goalsAgainst": 1,
-        "result": "W"
-      },
-      {
-        "date": "2026-11-28T13:00:00Z",
-        "opponent": "Real Betis Balompié",
-        "goalsFor": 1,
-        "goalsAgainst": 0,
-        "result": "W"
-      },
-      {
-        "date": "2026-11-21T15:15:00Z",
-        "opponent": "Valencia CF",
-        "goalsFor": 0,
-        "goalsAgainst": 1,
-        "result": "L"
-      }
-    ],
-    "Ipswich Town FC": [
-      {
-        "date": "2026-12-12T15:00:00Z",
-        "opponent": "Newcastle United FC",
-        "goalsFor": 0,
-        "goalsAgainst": 3,
-        "result": "L"
-      },
-      {
-        "date": "2026-12-05T15:00:00Z",
-        "opponent": "Leeds United FC",
-        "goalsFor": 1,
-        "goalsAgainst": 2,
-        "result": "L"
-      },
-      {
-        "date": "2026-12-01T20:00:00Z",
-        "opponent": "Coventry City FC",
-        "goalsFor": 0,
-        "goalsAgainst": 2,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-28T17:30:00Z",
-        "opponent": "Aston Villa FC",
-        "goalsFor": 2,
-        "goalsAgainst": 2,
-        "result": "D"
-      },
-      {
-        "date": "2026-11-21T15:00:00Z",
-        "opponent": "Tottenham Hotspur FC",
-        "goalsFor": 0,
-        "goalsAgainst": 2,
-        "result": "L"
-      }
-    ],
-    "Newcastle United FC": [
-      {
-        "date": "2026-12-12T15:00:00Z",
-        "opponent": "Ipswich Town FC",
-        "goalsFor": 3,
-        "goalsAgainst": 0,
-        "result": "W"
-      },
-      {
-        "date": "2026-12-06T14:00:00Z",
-        "opponent": "Sunderland AFC",
-        "goalsFor": 0,
-        "goalsAgainst": 1,
-        "result": "L"
-      },
-      {
-        "date": "2026-12-02T20:15:00Z",
-        "opponent": "Manchester United FC",
-        "goalsFor": 2,
-        "goalsAgainst": 1,
-        "result": "W"
-      },
-      {
-        "date": "2026-11-29T14:05:00Z",
-        "opponent": "Brighton & Hove Albion FC",
-        "goalsFor": 1,
-        "goalsAgainst": 0,
-        "result": "W"
-      },
-      {
-        "date": "2026-11-21T17:30:00Z",
-        "opponent": "Arsenal FC",
-        "goalsFor": 2,
-        "goalsAgainst": 2,
-        "result": "D"
-      }
-    ],
-    "Liverpool FC": [
-      {
-        "date": "2026-12-12T15:00:00Z",
-        "opponent": "Leeds United FC",
-        "goalsFor": 0,
-        "goalsAgainst": 0,
-        "result": "D"
-      },
-      {
-        "date": "2026-12-05T12:30:00Z",
-        "opponent": "Chelsea FC",
-        "goalsFor": 0,
-        "goalsAgainst": 3,
-        "result": "L"
-      },
-      {
-        "date": "2026-12-02T19:30:00Z",
-        "opponent": "Sunderland AFC",
-        "goalsFor": 2,
-        "goalsAgainst": 1,
-        "result": "W"
-      },
-      {
-        "date": "2026-11-29T12:00:00Z",
-        "opponent": "Everton FC",
-        "goalsFor": 1,
-        "goalsAgainst": 1,
-        "result": "D"
-      },
-      {
-        "date": "2026-11-22T16:30:00Z",
-        "opponent": "Manchester United FC",
-        "goalsFor": 4,
-        "goalsAgainst": 0,
-        "result": "W"
-      }
-    ],
-    "Leeds United FC": [
-      {
-        "date": "2026-12-12T15:00:00Z",
-        "opponent": "Liverpool FC",
-        "goalsFor": 0,
-        "goalsAgainst": 0,
-        "result": "D"
-      },
-      {
-        "date": "2026-12-05T15:00:00Z",
-        "opponent": "Ipswich Town FC",
-        "goalsFor": 2,
-        "goalsAgainst": 1,
-        "result": "W"
-      },
-      {
-        "date": "2026-12-02T19:30:00Z",
-        "opponent": "Manchester City FC",
-        "goalsFor": 0,
-        "goalsAgainst": 2,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-28T15:00:00Z",
-        "opponent": "Coventry City FC",
-        "goalsFor": 3,
-        "goalsAgainst": 0,
-        "result": "W"
-      },
-      {
-        "date": "2026-11-21T15:00:00Z",
-        "opponent": "Chelsea FC",
-        "goalsFor": 4,
-        "goalsAgainst": 1,
-        "result": "W"
-      }
-    ],
-    "Fulham FC": [
-      {
-        "date": "2026-12-12T15:00:00Z",
-        "opponent": "Brentford FC",
-        "goalsFor": 0,
-        "goalsAgainst": 2,
-        "result": "L"
-      },
-      {
-        "date": "2026-12-06T14:00:00Z",
-        "opponent": "Everton FC",
-        "goalsFor": 2,
-        "goalsAgainst": 2,
-        "result": "D"
-      },
-      {
-        "date": "2026-12-03T20:00:00Z",
-        "opponent": "Tottenham Hotspur FC",
-        "goalsFor": 1,
-        "goalsAgainst": 1,
-        "result": "D"
-      },
-      {
-        "date": "2026-11-29T14:05:00Z",
-        "opponent": "AFC Bournemouth",
-        "goalsFor": 1,
-        "goalsAgainst": 2,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-21T12:30:00Z",
-        "opponent": "Manchester City FC",
-        "goalsFor": 1,
-        "goalsAgainst": 1,
-        "result": "D"
-      }
-    ],
-    "Brentford FC": [
-      {
-        "date": "2026-12-12T15:00:00Z",
-        "opponent": "Fulham FC",
-        "goalsFor": 2,
-        "goalsAgainst": 0,
-        "result": "W"
-      },
-      {
-        "date": "2026-12-05T20:00:00Z",
-        "opponent": "Manchester City FC",
-        "goalsFor": 1,
-        "goalsAgainst": 1,
-        "result": "D"
-      },
-      {
-        "date": "2026-12-02T20:15:00Z",
-        "opponent": "Arsenal FC",
-        "goalsFor": 1,
-        "goalsAgainst": 1,
-        "result": "D"
-      },
-      {
-        "date": "2026-11-28T15:00:00Z",
-        "opponent": "Manchester United FC",
-        "goalsFor": 4,
-        "goalsAgainst": 0,
-        "result": "W"
-      },
-      {
-        "date": "2026-11-23T20:00:00Z",
-        "opponent": "Everton FC",
-        "goalsFor": 4,
-        "goalsAgainst": 0,
-        "result": "W"
-      }
-    ],
-    "SC Paderborn 07": [
-      {
-        "date": "2026-12-12T14:30:00Z",
-        "opponent": "SV 07 Elversberg",
-        "goalsFor": 1,
-        "goalsAgainst": 4,
-        "result": "L"
-      },
-      {
-        "date": "2026-12-04T19:30:00Z",
-        "opponent": "FC Bayern München",
-        "goalsFor": 0,
-        "goalsAgainst": 1,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-28T14:30:00Z",
-        "opponent": "FC Schalke 04",
-        "goalsFor": 8,
-        "goalsAgainst": 1,
-        "result": "W"
-      },
-      {
-        "date": "2026-11-21T14:30:00Z",
-        "opponent": "Bayer 04 Leverkusen",
-        "goalsFor": 0,
-        "goalsAgainst": 4,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-07T14:30:00Z",
-        "opponent": "Eintracht Frankfurt",
-        "goalsFor": 2,
-        "goalsAgainst": 2,
-        "result": "D"
-      }
-    ],
-    "SV 07 Elversberg": [
-      {
-        "date": "2026-12-12T14:30:00Z",
-        "opponent": "SC Paderborn 07",
-        "goalsFor": 4,
-        "goalsAgainst": 1,
-        "result": "W"
-      },
-      {
-        "date": "2026-12-06T16:30:00Z",
-        "opponent": "VfB Stuttgart",
-        "goalsFor": 5,
-        "goalsAgainst": 2,
-        "result": "W"
-      },
-      {
-        "date": "2026-11-28T14:30:00Z",
-        "opponent": "1. FC Köln",
-        "goalsFor": 0,
-        "goalsAgainst": 5,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-21T14:30:00Z",
-        "opponent": "SC Freiburg",
-        "goalsFor": 0,
-        "goalsAgainst": 1,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-07T14:30:00Z",
-        "opponent": "Borussia Dortmund",
-        "goalsFor": 1,
-        "goalsAgainst": 2,
-        "result": "L"
-      }
-    ],
-    "VfB Stuttgart": [
-      {
-        "date": "2026-12-12T14:30:00Z",
-        "opponent": "1. FC Union Berlin",
-        "goalsFor": 2,
-        "goalsAgainst": 1,
-        "result": "W"
-      },
-      {
-        "date": "2026-12-06T16:30:00Z",
-        "opponent": "SV 07 Elversberg",
-        "goalsFor": 2,
-        "goalsAgainst": 5,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-28T17:30:00Z",
-        "opponent": "Eintracht Frankfurt",
-        "goalsFor": 2,
-        "goalsAgainst": 2,
-        "result": "D"
-      },
-      {
-        "date": "2026-11-21T17:30:00Z",
-        "opponent": "FC Schalke 04",
-        "goalsFor": 0,
-        "goalsAgainst": 0,
-        "result": "D"
-      },
-      {
-        "date": "2026-11-07T17:30:00Z",
-        "opponent": "SV Werder Bremen",
-        "goalsFor": 1,
-        "goalsAgainst": 0,
-        "result": "W"
-      }
-    ],
-    "1. FC Union Berlin": [
-      {
-        "date": "2026-12-12T14:30:00Z",
-        "opponent": "VfB Stuttgart",
-        "goalsFor": 1,
-        "goalsAgainst": 2,
-        "result": "L"
-      },
-      {
-        "date": "2026-12-05T14:30:00Z",
-        "opponent": "Hamburger SV",
-        "goalsFor": 1,
-        "goalsAgainst": 2,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-28T14:30:00Z",
-        "opponent": "1. FSV Mainz 05",
-        "goalsFor": 1,
-        "goalsAgainst": 2,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-21T14:30:00Z",
-        "opponent": "RB Leipzig",
-        "goalsFor": 1,
-        "goalsAgainst": 5,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-08T16:30:00Z",
-        "opponent": "SC Freiburg",
-        "goalsFor": 0,
-        "goalsAgainst": 2,
-        "result": "L"
-      }
-    ],
-    "Borussia Dortmund": [
-      {
-        "date": "2026-12-12T14:30:00Z",
-        "opponent": "FC Augsburg",
-        "goalsFor": 4,
-        "goalsAgainst": 2,
-        "result": "W"
-      },
-      {
-        "date": "2026-12-06T14:30:00Z",
-        "opponent": "FC Schalke 04",
-        "goalsFor": 1,
-        "goalsAgainst": 0,
-        "result": "W"
-      },
-      {
-        "date": "2026-11-29T18:30:00Z",
-        "opponent": "Bayer 04 Leverkusen",
-        "goalsFor": 1,
-        "goalsAgainst": 2,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-21T14:30:00Z",
-        "opponent": "Borussia Mönchengladbach",
-        "goalsFor": 1,
-        "goalsAgainst": 0,
-        "result": "W"
-      },
-      {
-        "date": "2026-11-07T14:30:00Z",
-        "opponent": "SV 07 Elversberg",
-        "goalsFor": 2,
-        "goalsAgainst": 1,
-        "result": "W"
-      }
-    ],
-    "FC Augsburg": [
-      {
-        "date": "2026-12-12T14:30:00Z",
-        "opponent": "Borussia Dortmund",
-        "goalsFor": 2,
-        "goalsAgainst": 4,
-        "result": "L"
-      },
-      {
-        "date": "2026-12-05T14:30:00Z",
-        "opponent": "1. FC Köln",
-        "goalsFor": 2,
-        "goalsAgainst": 0,
-        "result": "W"
-      },
-      {
-        "date": "2026-11-29T16:30:00Z",
-        "opponent": "TSG 1899 Hoffenheim",
-        "goalsFor": 4,
-        "goalsAgainst": 0,
-        "result": "W"
-      },
-      {
-        "date": "2026-11-22T14:30:00Z",
-        "opponent": "1. FSV Mainz 05",
-        "goalsFor": 3,
-        "goalsAgainst": 1,
-        "result": "W"
-      },
-      {
-        "date": "2026-11-07T14:30:00Z",
-        "opponent": "RB Leipzig",
-        "goalsFor": 2,
-        "goalsAgainst": 5,
-        "result": "L"
-      }
-    ],
-    "1. FC Köln": [
-      {
-        "date": "2026-12-12T14:30:00Z",
-        "opponent": "RB Leipzig",
-        "goalsFor": 4,
-        "goalsAgainst": 1,
-        "result": "W"
-      },
-      {
-        "date": "2026-12-05T14:30:00Z",
-        "opponent": "FC Augsburg",
-        "goalsFor": 0,
-        "goalsAgainst": 2,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-28T14:30:00Z",
-        "opponent": "SV 07 Elversberg",
-        "goalsFor": 5,
-        "goalsAgainst": 0,
-        "result": "W"
-      },
-      {
-        "date": "2026-11-20T19:30:00Z",
-        "opponent": "FC Bayern München",
-        "goalsFor": 1,
-        "goalsAgainst": 1,
-        "result": "D"
-      },
-      {
-        "date": "2026-11-08T14:30:00Z",
-        "opponent": "Bayer 04 Leverkusen",
-        "goalsFor": 1,
-        "goalsAgainst": 2,
-        "result": "L"
-      }
-    ],
-    "RB Leipzig": [
-      {
-        "date": "2026-12-12T14:30:00Z",
-        "opponent": "1. FC Köln",
-        "goalsFor": 1,
-        "goalsAgainst": 4,
-        "result": "L"
-      },
-      {
-        "date": "2026-12-05T14:30:00Z",
-        "opponent": "1. FSV Mainz 05",
-        "goalsFor": 1,
-        "goalsAgainst": 3,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-29T14:30:00Z",
-        "opponent": "SC Freiburg",
-        "goalsFor": 2,
-        "goalsAgainst": 2,
-        "result": "D"
-      },
-      {
-        "date": "2026-11-21T14:30:00Z",
-        "opponent": "1. FC Union Berlin",
-        "goalsFor": 5,
-        "goalsAgainst": 1,
-        "result": "W"
-      },
-      {
-        "date": "2026-11-07T14:30:00Z",
-        "opponent": "FC Augsburg",
-        "goalsFor": 5,
-        "goalsAgainst": 2,
-        "result": "W"
-      }
-    ],
-    "Cagliari Calcio": [
-      {
-        "date": "2026-12-12T14:00:00Z",
-        "opponent": "Venezia FC",
-        "goalsFor": 0,
-        "goalsAgainst": 0,
-        "result": "D"
-      },
-      {
-        "date": "2026-12-07T19:45:00Z",
-        "opponent": "ACF Fiorentina",
-        "goalsFor": 1,
-        "goalsAgainst": 3,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-30T19:45:00Z",
-        "opponent": "AC Milan",
-        "goalsFor": 0,
-        "goalsAgainst": 1,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-21T14:00:00Z",
-        "opponent": "Como 1907",
-        "goalsFor": 0,
-        "goalsAgainst": 2,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-07T14:00:00Z",
-        "opponent": "Frosinone Calcio",
-        "goalsFor": 1,
-        "goalsAgainst": 0,
-        "result": "W"
-      }
-    ],
-    "Venezia FC": [
-      {
-        "date": "2026-12-12T14:00:00Z",
-        "opponent": "Cagliari Calcio",
-        "goalsFor": 0,
-        "goalsAgainst": 0,
-        "result": "D"
-      },
-      {
-        "date": "2026-12-07T17:30:00Z",
-        "opponent": "US Sassuolo Calcio",
-        "goalsFor": 2,
-        "goalsAgainst": 1,
-        "result": "W"
-      },
-      {
-        "date": "2026-11-27T19:45:00Z",
-        "opponent": "Bologna FC 1909",
-        "goalsFor": 0,
-        "goalsAgainst": 0,
-        "result": "D"
-      },
-      {
-        "date": "2026-11-22T11:30:00Z",
-        "opponent": "Juventus FC",
-        "goalsFor": 0,
-        "goalsAgainst": 4,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-06T19:45:00Z",
-        "opponent": "Udinese Calcio",
-        "goalsFor": 2,
-        "goalsAgainst": 1,
-        "result": "W"
-      }
-    ],
-    "Levante UD": [
-      {
-        "date": "2026-12-12T13:00:00Z",
-        "opponent": "Deportivo Alavés",
-        "goalsFor": 3,
-        "goalsAgainst": 3,
-        "result": "D"
-      },
-      {
-        "date": "2026-12-05T15:15:00Z",
-        "opponent": "Rayo Vallecano de Madrid",
-        "goalsFor": 1,
-        "goalsAgainst": 2,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-27T20:00:00Z",
-        "opponent": "Real Racing Club de Santander",
-        "goalsFor": 1,
-        "goalsAgainst": 3,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-23T20:00:00Z",
-        "opponent": "Elche CF",
-        "goalsFor": 1,
-        "goalsAgainst": 1,
-        "result": "D"
-      },
-      {
-        "date": "2026-11-08T17:30:00Z",
-        "opponent": "RC Celta de Vigo",
-        "goalsFor": 0,
-        "goalsAgainst": 0,
-        "result": "D"
-      }
-    ],
-    "Deportivo Alavés": [
-      {
-        "date": "2026-12-12T13:00:00Z",
-        "opponent": "Levante UD",
-        "goalsFor": 3,
-        "goalsAgainst": 3,
-        "result": "D"
-      },
-      {
-        "date": "2026-12-04T20:00:00Z",
-        "opponent": "RCD Espanyol de Barcelona",
-        "goalsFor": 2,
-        "goalsAgainst": 2,
-        "result": "D"
-      },
-      {
-        "date": "2026-11-28T20:00:00Z",
-        "opponent": "Real Madrid CF",
-        "goalsFor": 2,
-        "goalsAgainst": 1,
-        "result": "W"
-      },
-      {
-        "date": "2026-11-21T13:00:00Z",
-        "opponent": "RC Deportivo La Coruña",
-        "goalsFor": 3,
-        "goalsAgainst": 1,
-        "result": "W"
-      },
-      {
-        "date": "2026-11-06T20:00:00Z",
-        "opponent": "Sevilla FC",
-        "goalsFor": 0,
-        "goalsAgainst": 0,
-        "result": "D"
-      }
-    ],
-    "Elche CF": [
-      {
-        "date": "2026-12-11T20:00:00Z",
-        "opponent": "Sevilla FC",
-        "goalsFor": 0,
-        "goalsAgainst": 0,
-        "result": "D"
-      },
-      {
-        "date": "2026-12-06T13:00:00Z",
-        "opponent": "CA Osasuna",
-        "goalsFor": 0,
-        "goalsAgainst": 2,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-28T17:30:00Z",
-        "opponent": "Club Atlético de Madrid",
-        "goalsFor": 2,
-        "goalsAgainst": 3,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-23T20:00:00Z",
-        "opponent": "Levante UD",
-        "goalsFor": 1,
-        "goalsAgainst": 1,
-        "result": "D"
-      },
-      {
-        "date": "2026-11-08T13:00:00Z",
-        "opponent": "Real Betis Balompié",
-        "goalsFor": 0,
-        "goalsAgainst": 2,
-        "result": "L"
-      }
-    ],
-    "Sevilla FC": [
-      {
-        "date": "2026-12-11T20:00:00Z",
-        "opponent": "Elche CF",
-        "goalsFor": 0,
-        "goalsAgainst": 0,
-        "result": "D"
-      },
-      {
-        "date": "2026-12-07T20:00:00Z",
-        "opponent": "Málaga CF",
-        "goalsFor": 6,
-        "goalsAgainst": 1,
-        "result": "W"
-      },
-      {
-        "date": "2026-11-29T20:00:00Z",
-        "opponent": "Real Sociedad de Fútbol",
-        "goalsFor": 4,
-        "goalsAgainst": 2,
-        "result": "W"
-      },
-      {
-        "date": "2026-11-21T17:30:00Z",
-        "opponent": "Real Betis Balompié",
-        "goalsFor": 1,
-        "goalsAgainst": 1,
-        "result": "D"
-      },
-      {
-        "date": "2026-11-06T20:00:00Z",
-        "opponent": "Deportivo Alavés",
-        "goalsFor": 0,
-        "goalsAgainst": 0,
-        "result": "D"
-      }
-    ],
-    "Udinese Calcio": [
-      {
-        "date": "2026-12-11T19:45:00Z",
-        "opponent": "Frosinone Calcio",
-        "goalsFor": 2,
-        "goalsAgainst": 3,
-        "result": "L"
-      },
-      {
-        "date": "2026-12-06T17:00:00Z",
-        "opponent": "Juventus FC",
-        "goalsFor": 0,
-        "goalsAgainst": 4,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-29T11:30:00Z",
-        "opponent": "ACF Fiorentina",
-        "goalsFor": 1,
-        "goalsAgainst": 0,
-        "result": "W"
-      },
-      {
-        "date": "2026-11-22T14:00:00Z",
-        "opponent": "Bologna FC 1909",
-        "goalsFor": 1,
-        "goalsAgainst": 1,
-        "result": "D"
-      },
-      {
-        "date": "2026-11-06T19:45:00Z",
-        "opponent": "Venezia FC",
-        "goalsFor": 1,
-        "goalsAgainst": 2,
-        "result": "L"
-      }
-    ],
-    "Frosinone Calcio": [
-      {
-        "date": "2026-12-11T19:45:00Z",
-        "opponent": "Udinese Calcio",
-        "goalsFor": 3,
-        "goalsAgainst": 2,
-        "result": "W"
-      },
-      {
-        "date": "2026-12-05T17:00:00Z",
-        "opponent": "FC Internazionale Milano",
-        "goalsFor": 4,
-        "goalsAgainst": 4,
-        "result": "D"
-      },
-      {
-        "date": "2026-11-28T14:00:00Z",
-        "opponent": "Parma Calcio 1913",
-        "goalsFor": 3,
-        "goalsAgainst": 0,
-        "result": "W"
-      },
-      {
-        "date": "2026-11-22T17:00:00Z",
-        "opponent": "AC Milan",
-        "goalsFor": 1,
-        "goalsAgainst": 5,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-07T14:00:00Z",
-        "opponent": "Cagliari Calcio",
-        "goalsFor": 0,
-        "goalsAgainst": 1,
-        "result": "L"
-      }
-    ],
     "AJ Auxerre": [
       {
         "date": "2026-12-11T19:45:00Z",
@@ -3491,105 +3565,9 @@
         "goalsAgainst": 1,
         "result": "W"
       }
-    ],
-    "Hamburger SV": [
-      {
-        "date": "2026-12-11T19:30:00Z",
-        "opponent": "FC Schalke 04",
-        "goalsFor": 1,
-        "goalsAgainst": 3,
-        "result": "L"
-      },
-      {
-        "date": "2026-12-05T14:30:00Z",
-        "opponent": "1. FC Union Berlin",
-        "goalsFor": 2,
-        "goalsAgainst": 1,
-        "result": "W"
-      },
-      {
-        "date": "2026-11-28T14:30:00Z",
-        "opponent": "FC Bayern München",
-        "goalsFor": 0,
-        "goalsAgainst": 0,
-        "result": "D"
-      },
-      {
-        "date": "2026-11-22T16:30:00Z",
-        "opponent": "SV Werder Bremen",
-        "goalsFor": 0,
-        "goalsAgainst": 4,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-06T19:30:00Z",
-        "opponent": "Borussia Mönchengladbach",
-        "goalsFor": 3,
-        "goalsAgainst": 1,
-        "result": "W"
-      }
-    ],
-    "FC Schalke 04": [
-      {
-        "date": "2026-12-11T19:30:00Z",
-        "opponent": "Hamburger SV",
-        "goalsFor": 3,
-        "goalsAgainst": 1,
-        "result": "W"
-      },
-      {
-        "date": "2026-12-06T14:30:00Z",
-        "opponent": "Borussia Dortmund",
-        "goalsFor": 0,
-        "goalsAgainst": 1,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-28T14:30:00Z",
-        "opponent": "SC Paderborn 07",
-        "goalsFor": 1,
-        "goalsAgainst": 8,
-        "result": "L"
-      },
-      {
-        "date": "2026-11-21T17:30:00Z",
-        "opponent": "VfB Stuttgart",
-        "goalsFor": 0,
-        "goalsAgainst": 0,
-        "result": "D"
-      },
-      {
-        "date": "2026-11-08T18:30:00Z",
-        "opponent": "TSG 1899 Hoffenheim",
-        "goalsFor": 1,
-        "goalsAgainst": 2,
-        "result": "L"
-      }
     ]
   },
   "matches": [
-    {
-      "id": 565852,
-      "league": "德甲",
-      "leagueCode": "BL1",
-      "utcDate": "2026-11-06T19:30:00Z",
-      "status": "FINISHED",
-      "home": "Hamburger SV",
-      "away": "Borussia Mönchengladbach",
-      "homeScore": 3,
-      "awayScore": 1
-    },
-    {
-      "id": 558537,
-      "league": "意甲",
-      "leagueCode": "SA",
-      "utcDate": "2026-11-06T19:45:00Z",
-      "status": "FINISHED",
-      "home": "Venezia FC",
-      "away": "Udinese Calcio",
-      "homeScore": 2,
-      "awayScore": 1
-    },
     {
       "id": 559638,
       "league": "法甲",
@@ -3600,138 +3578,6 @@
       "away": "RC Strasbourg Alsace",
       "homeScore": 3,
       "awayScore": 1
-    },
-    {
-      "id": 564740,
-      "league": "西甲",
-      "leagueCode": "PD",
-      "utcDate": "2026-11-06T20:00:00Z",
-      "status": "FINISHED",
-      "home": "Sevilla FC",
-      "away": "Deportivo Alavés",
-      "homeScore": 0,
-      "awayScore": 0
-    },
-    {
-      "id": 564744,
-      "league": "西甲",
-      "leagueCode": "PD",
-      "utcDate": "2026-11-07T13:00:00Z",
-      "status": "FINISHED",
-      "home": "Málaga CF",
-      "away": "Real Racing Club de Santander",
-      "homeScore": 1,
-      "awayScore": 2
-    },
-    {
-      "id": 558532,
-      "league": "意甲",
-      "leagueCode": "SA",
-      "utcDate": "2026-11-07T14:00:00Z",
-      "status": "FINISHED",
-      "home": "Torino FC",
-      "away": "US Lecce",
-      "homeScore": 1,
-      "awayScore": 1
-    },
-    {
-      "id": 558534,
-      "league": "意甲",
-      "leagueCode": "SA",
-      "utcDate": "2026-11-07T14:00:00Z",
-      "status": "FINISHED",
-      "home": "Cagliari Calcio",
-      "away": "Frosinone Calcio",
-      "homeScore": 1,
-      "awayScore": 0
-    },
-    {
-      "id": 565848,
-      "league": "德甲",
-      "leagueCode": "BL1",
-      "utcDate": "2026-11-07T14:30:00Z",
-      "status": "FINISHED",
-      "home": "RB Leipzig",
-      "away": "FC Augsburg",
-      "homeScore": 5,
-      "awayScore": 2
-    },
-    {
-      "id": 565850,
-      "league": "德甲",
-      "leagueCode": "BL1",
-      "utcDate": "2026-11-07T14:30:00Z",
-      "status": "FINISHED",
-      "home": "Borussia Dortmund",
-      "away": "SV 07 Elversberg",
-      "homeScore": 2,
-      "awayScore": 1
-    },
-    {
-      "id": 565851,
-      "league": "德甲",
-      "leagueCode": "BL1",
-      "utcDate": "2026-11-07T14:30:00Z",
-      "status": "FINISHED",
-      "home": "1. FSV Mainz 05",
-      "away": "FC Bayern München",
-      "homeScore": 1,
-      "awayScore": 2
-    },
-    {
-      "id": 565853,
-      "league": "德甲",
-      "leagueCode": "BL1",
-      "utcDate": "2026-11-07T14:30:00Z",
-      "status": "FINISHED",
-      "home": "SC Paderborn 07",
-      "away": "Eintracht Frankfurt",
-      "homeScore": 2,
-      "awayScore": 2
-    },
-    {
-      "id": 564745,
-      "league": "西甲",
-      "leagueCode": "PD",
-      "utcDate": "2026-11-07T15:15:00Z",
-      "status": "FINISHED",
-      "home": "RCD Espanyol de Barcelona",
-      "away": "RC Deportivo La Coruña",
-      "homeScore": 0,
-      "awayScore": 0
-    },
-    {
-      "id": 558535,
-      "league": "意甲",
-      "leagueCode": "SA",
-      "utcDate": "2026-11-07T17:00:00Z",
-      "status": "FINISHED",
-      "home": "Parma Calcio 1913",
-      "away": "Bologna FC 1909",
-      "homeScore": 1,
-      "awayScore": 2
-    },
-    {
-      "id": 564739,
-      "league": "西甲",
-      "leagueCode": "PD",
-      "utcDate": "2026-11-07T17:30:00Z",
-      "status": "FINISHED",
-      "home": "CA Osasuna",
-      "away": "Athletic Club",
-      "homeScore": 1,
-      "awayScore": 1
-    },
-    {
-      "id": 565849,
-      "league": "德甲",
-      "leagueCode": "BL1",
-      "utcDate": "2026-11-07T17:30:00Z",
-      "status": "FINISHED",
-      "home": "VfB Stuttgart",
-      "away": "SV Werder Bremen",
-      "homeScore": 1,
-      "awayScore": 0
     },
     {
       "id": 559637,
@@ -3745,28 +3591,6 @@
       "awayScore": 1
     },
     {
-      "id": 558531,
-      "league": "意甲",
-      "leagueCode": "SA",
-      "utcDate": "2026-11-07T19:45:00Z",
-      "status": "FINISHED",
-      "home": "AS Roma",
-      "away": "US Sassuolo Calcio",
-      "homeScore": 3,
-      "awayScore": 0
-    },
-    {
-      "id": 564741,
-      "league": "西甲",
-      "leagueCode": "PD",
-      "utcDate": "2026-11-07T20:00:00Z",
-      "status": "FINISHED",
-      "home": "Valencia CF",
-      "away": "Real Madrid CF",
-      "homeScore": 0,
-      "awayScore": 3
-    },
-    {
       "id": 559635,
       "league": "法甲",
       "leagueCode": "FL1",
@@ -3776,17 +3600,6 @@
       "away": "ES Troyes AC",
       "homeScore": 1,
       "awayScore": 0
-    },
-    {
-      "id": 558533,
-      "league": "意甲",
-      "leagueCode": "SA",
-      "utcDate": "2026-11-08T11:30:00Z",
-      "status": "FINISHED",
-      "home": "SSC Napoli",
-      "away": "SS Lazio",
-      "homeScore": 1,
-      "awayScore": 1
     },
     {
       "id": 564738,
@@ -3800,28 +3613,6 @@
       "awayScore": 2
     },
     {
-      "id": 558536,
-      "league": "意甲",
-      "leagueCode": "SA",
-      "utcDate": "2026-11-08T14:00:00Z",
-      "status": "FINISHED",
-      "home": "Genoa CFC",
-      "away": "AC Milan",
-      "homeScore": 1,
-      "awayScore": 2
-    },
-    {
-      "id": 558538,
-      "league": "意甲",
-      "leagueCode": "SA",
-      "utcDate": "2026-11-08T14:00:00Z",
-      "status": "FINISHED",
-      "home": "AC Monza",
-      "away": "Atalanta BC",
-      "homeScore": 0,
-      "awayScore": 1
-    },
-    {
       "id": 559636,
       "league": "法甲",
       "leagueCode": "FL1",
@@ -3829,17 +3620,6 @@
       "status": "FINISHED",
       "home": "Stade Rennais FC 1901",
       "away": "Lille OSC",
-      "homeScore": 1,
-      "awayScore": 2
-    },
-    {
-      "id": 565855,
-      "league": "德甲",
-      "leagueCode": "BL1",
-      "utcDate": "2026-11-08T14:30:00Z",
-      "status": "FINISHED",
-      "home": "1. FC Köln",
-      "away": "Bayer 04 Leverkusen",
       "homeScore": 1,
       "awayScore": 2
     },
@@ -3888,72 +3668,6 @@
       "awayScore": 2
     },
     {
-      "id": 565854,
-      "league": "德甲",
-      "leagueCode": "BL1",
-      "utcDate": "2026-11-08T16:30:00Z",
-      "status": "FINISHED",
-      "home": "SC Freiburg",
-      "away": "1. FC Union Berlin",
-      "homeScore": 2,
-      "awayScore": 0
-    },
-    {
-      "id": 558530,
-      "league": "意甲",
-      "leagueCode": "SA",
-      "utcDate": "2026-11-08T17:00:00Z",
-      "status": "FINISHED",
-      "home": "FC Internazionale Milano",
-      "away": "Como 1907",
-      "homeScore": 2,
-      "awayScore": 0
-    },
-    {
-      "id": 564742,
-      "league": "西甲",
-      "leagueCode": "PD",
-      "utcDate": "2026-11-08T17:30:00Z",
-      "status": "FINISHED",
-      "home": "RC Celta de Vigo",
-      "away": "Levante UD",
-      "homeScore": 0,
-      "awayScore": 0
-    },
-    {
-      "id": 564747,
-      "league": "西甲",
-      "leagueCode": "PD",
-      "utcDate": "2026-11-08T17:30:00Z",
-      "status": "FINISHED",
-      "home": "Villarreal CF",
-      "away": "Getafe CF",
-      "homeScore": 2,
-      "awayScore": 0
-    },
-    {
-      "id": 565856,
-      "league": "德甲",
-      "leagueCode": "BL1",
-      "utcDate": "2026-11-08T18:30:00Z",
-      "status": "FINISHED",
-      "home": "TSG 1899 Hoffenheim",
-      "away": "FC Schalke 04",
-      "homeScore": 2,
-      "awayScore": 1
-    },
-    {
-      "id": 558529,
-      "league": "意甲",
-      "leagueCode": "SA",
-      "utcDate": "2026-11-08T19:45:00Z",
-      "status": "FINISHED",
-      "home": "ACF Fiorentina",
-      "away": "Juventus FC",
-      "homeScore": 2,
-      "awayScore": 2
-    },
-    {
       "id": 559630,
       "league": "法甲",
       "leagueCode": "FL1",
@@ -3995,17 +3709,6 @@
       "home": "Athletic Club",
       "away": "RCD Espanyol de Barcelona",
       "homeScore": 0,
-      "awayScore": 1
-    },
-    {
-      "id": 560643,
-      "league": "英超",
-      "leagueCode": "PL",
-      "utcDate": "2026-11-21T12:30:00Z",
-      "status": "FINISHED",
-      "home": "Manchester City FC",
-      "away": "Fulham FC",
-      "homeScore": 1,
       "awayScore": 1
     },
     {
@@ -4119,39 +3822,6 @@
       "awayScore": 0
     },
     {
-      "id": 560647,
-      "league": "英超",
-      "leagueCode": "PL",
-      "utcDate": "2026-11-21T15:00:00Z",
-      "status": "FINISHED",
-      "home": "AFC Bournemouth",
-      "away": "Nottingham Forest FC",
-      "homeScore": 2,
-      "awayScore": 0
-    },
-    {
-      "id": 560648,
-      "league": "英超",
-      "leagueCode": "PL",
-      "utcDate": "2026-11-21T15:00:00Z",
-      "status": "FINISHED",
-      "home": "Tottenham Hotspur FC",
-      "away": "Ipswich Town FC",
-      "homeScore": 2,
-      "awayScore": 0
-    },
-    {
-      "id": 560650,
-      "league": "英超",
-      "leagueCode": "PL",
-      "utcDate": "2026-11-21T15:00:00Z",
-      "status": "FINISHED",
-      "home": "Coventry City FC",
-      "away": "Crystal Palace FC",
-      "homeScore": 3,
-      "awayScore": 2
-    },
-    {
       "id": 564751,
       "league": "西甲",
       "leagueCode": "PD",
@@ -4183,17 +3853,6 @@
       "away": "AS Roma",
       "homeScore": 1,
       "awayScore": 5
-    },
-    {
-      "id": 560651,
-      "league": "英超",
-      "leagueCode": "PL",
-      "utcDate": "2026-11-21T17:30:00Z",
-      "status": "FINISHED",
-      "home": "Newcastle United FC",
-      "away": "Arsenal FC",
-      "homeScore": 2,
-      "awayScore": 2
     },
     {
       "id": 564756,
@@ -4306,17 +3965,6 @@
       "awayScore": 2
     },
     {
-      "id": 560646,
-      "league": "英超",
-      "leagueCode": "PL",
-      "utcDate": "2026-11-22T14:00:00Z",
-      "status": "FINISHED",
-      "home": "Hull City AFC",
-      "away": "Brighton & Hove Albion FC",
-      "homeScore": 2,
-      "awayScore": 0
-    },
-    {
       "id": 558522,
       "league": "意甲",
       "leagueCode": "SA",
@@ -4381,17 +4029,6 @@
       "away": "Stade Rennais FC 1901",
       "homeScore": 1,
       "awayScore": 1
-    },
-    {
-      "id": 560645,
-      "league": "英超",
-      "leagueCode": "PL",
-      "utcDate": "2026-11-22T16:30:00Z",
-      "status": "FINISHED",
-      "home": "Liverpool FC",
-      "away": "Manchester United FC",
-      "homeScore": 4,
-      "awayScore": 0
     },
     {
       "id": 565863,
@@ -4468,17 +4105,6 @@
       "home": "AC Monza",
       "away": "ACF Fiorentina",
       "homeScore": 3,
-      "awayScore": 0
-    },
-    {
-      "id": 560649,
-      "league": "英超",
-      "leagueCode": "PL",
-      "utcDate": "2026-11-23T20:00:00Z",
-      "status": "FINISHED",
-      "home": "Brentford FC",
-      "away": "Everton FC",
-      "homeScore": 4,
       "awayScore": 0
     },
     {
@@ -6224,407 +5850,407 @@
       "league": "意甲",
       "leagueCode": "SA",
       "utcDate": "2026-12-18T17:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Frosinone Calcio",
       "away": "SS Lazio",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 2,
+      "awayScore": 6
     },
     {
       "id": 565894,
       "league": "德甲",
       "leagueCode": "BL1",
       "utcDate": "2026-12-18T19:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "FC Bayern München",
       "away": "SV Werder Bremen",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 2,
+      "awayScore": 0
     },
     {
       "id": 558486,
       "league": "意甲",
       "leagueCode": "SA",
       "utcDate": "2026-12-18T19:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "US Lecce",
       "away": "FC Internazionale Milano",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 1,
+      "awayScore": 5
     },
     {
       "id": 560695,
       "league": "英超",
       "leagueCode": "PL",
       "utcDate": "2026-12-19T12:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Brentford FC",
       "away": "Newcastle United FC",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 1,
+      "awayScore": 4
     },
     {
       "id": 564797,
       "league": "西甲",
       "leagueCode": "PD",
       "utcDate": "2026-12-19T13:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Sevilla FC",
       "away": "Real Racing Club de Santander",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 4,
+      "awayScore": 0
     },
     {
       "id": 558480,
       "league": "意甲",
       "leagueCode": "SA",
       "utcDate": "2026-12-19T14:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "US Sassuolo Calcio",
       "away": "Parma Calcio 1913",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 4,
+      "awayScore": 1
     },
     {
       "id": 565895,
       "league": "德甲",
       "leagueCode": "BL1",
       "utcDate": "2026-12-19T14:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "SV 07 Elversberg",
       "away": "Hamburger SV",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 1,
+      "awayScore": 1
     },
     {
       "id": 565896,
       "league": "德甲",
       "leagueCode": "BL1",
       "utcDate": "2026-12-19T14:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Bayer 04 Leverkusen",
       "away": "Eintracht Frankfurt",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 4,
+      "awayScore": 1
     },
     {
       "id": 565899,
       "league": "德甲",
       "leagueCode": "BL1",
       "utcDate": "2026-12-19T14:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "1. FSV Mainz 05",
       "away": "1. FC Köln",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 2,
+      "awayScore": 2
     },
     {
       "id": 565901,
       "league": "德甲",
       "leagueCode": "BL1",
       "utcDate": "2026-12-19T14:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "FC Augsburg",
       "away": "SC Paderborn 07",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 3,
+      "awayScore": 2
     },
     {
       "id": 560692,
       "league": "英超",
       "leagueCode": "PL",
       "utcDate": "2026-12-19T15:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Leeds United FC",
       "away": "Fulham FC",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 3,
+      "awayScore": 0
     },
     {
       "id": 560696,
       "league": "英超",
       "leagueCode": "PL",
       "utcDate": "2026-12-19T15:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Manchester City FC",
       "away": "Hull City AFC",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 2,
+      "awayScore": 1
     },
     {
       "id": 560698,
       "league": "英超",
       "leagueCode": "PL",
       "utcDate": "2026-12-19T15:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "AFC Bournemouth",
       "away": "Coventry City FC",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 1,
+      "awayScore": 1
     },
     {
       "id": 564791,
       "league": "西甲",
       "leagueCode": "PD",
       "utcDate": "2026-12-19T15:15:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Valencia CF",
       "away": "RCD Espanyol de Barcelona",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 0,
+      "awayScore": 2
     },
     {
       "id": 558479,
       "league": "意甲",
       "leagueCode": "SA",
       "utcDate": "2026-12-19T17:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "AC Milan",
       "away": "Como 1907",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 1,
+      "awayScore": 1
     },
     {
       "id": 560700,
       "league": "英超",
       "leagueCode": "PL",
       "utcDate": "2026-12-19T17:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Liverpool FC",
       "away": "Tottenham Hotspur FC",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 2,
+      "awayScore": 1
     },
     {
       "id": 564792,
       "league": "西甲",
       "leagueCode": "PD",
       "utcDate": "2026-12-19T17:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "CA Osasuna",
       "away": "Villarreal CF",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 1,
+      "awayScore": 3
     },
     {
       "id": 565898,
       "league": "德甲",
       "leagueCode": "BL1",
       "utcDate": "2026-12-19T17:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "RB Leipzig",
       "away": "Borussia Dortmund",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 2,
+      "awayScore": 0
     },
     {
       "id": 558481,
       "league": "意甲",
       "leagueCode": "SA",
       "utcDate": "2026-12-19T19:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "AS Roma",
       "away": "Juventus FC",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 0,
+      "awayScore": 3
     },
     {
       "id": 564793,
       "league": "西甲",
       "leagueCode": "PD",
       "utcDate": "2026-12-19T20:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "FC Barcelona",
       "away": "Real Sociedad de Fútbol",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 3,
+      "awayScore": 0
     },
     {
       "id": 558484,
       "league": "意甲",
       "leagueCode": "SA",
       "utcDate": "2026-12-20T11:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "ACF Fiorentina",
       "away": "Bologna FC 1909",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 1,
+      "awayScore": 3
     },
     {
       "id": 564795,
       "league": "西甲",
       "leagueCode": "PD",
       "utcDate": "2026-12-20T13:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Rayo Vallecano de Madrid",
       "away": "Málaga CF",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 3,
+      "awayScore": 2
     },
     {
       "id": 560693,
       "league": "英超",
       "leagueCode": "PL",
       "utcDate": "2026-12-20T14:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Brighton & Hove Albion FC",
       "away": "Ipswich Town FC",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 4,
+      "awayScore": 0
     },
     {
       "id": 560694,
       "league": "英超",
       "leagueCode": "PL",
       "utcDate": "2026-12-20T14:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Nottingham Forest FC",
       "away": "Everton FC",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 2,
+      "awayScore": 1
     },
     {
       "id": 560697,
       "league": "英超",
       "leagueCode": "PL",
       "utcDate": "2026-12-20T14:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Sunderland AFC",
       "away": "Crystal Palace FC",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 2,
+      "awayScore": 2
     },
     {
       "id": 558487,
       "league": "意甲",
       "leagueCode": "SA",
       "utcDate": "2026-12-20T14:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Torino FC",
       "away": "Cagliari Calcio",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 1,
+      "awayScore": 0
     },
     {
       "id": 558488,
       "league": "意甲",
       "leagueCode": "SA",
       "utcDate": "2026-12-20T14:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Venezia FC",
       "away": "AC Monza",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 1,
+      "awayScore": 2
     },
     {
       "id": 565897,
       "league": "德甲",
       "leagueCode": "BL1",
       "utcDate": "2026-12-20T14:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "SC Freiburg",
       "away": "VfB Stuttgart",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 2,
+      "awayScore": 1
     },
     {
       "id": 564794,
       "league": "西甲",
       "leagueCode": "PD",
       "utcDate": "2026-12-20T15:15:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "RC Celta de Vigo",
       "away": "Club Atlético de Madrid",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 0,
+      "awayScore": 2
     },
     {
       "id": 560699,
       "league": "英超",
       "leagueCode": "PL",
       "utcDate": "2026-12-20T16:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Arsenal FC",
       "away": "Manchester United FC",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 3,
+      "awayScore": 2
     },
     {
       "id": 565900,
       "league": "德甲",
       "leagueCode": "BL1",
       "utcDate": "2026-12-20T16:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "1. FC Union Berlin",
       "away": "TSG 1899 Hoffenheim",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 1,
+      "awayScore": 5
     },
     {
       "id": 558485,
       "league": "意甲",
       "leagueCode": "SA",
       "utcDate": "2026-12-20T17:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Genoa CFC",
       "away": "Udinese Calcio",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 0,
+      "awayScore": 2
     },
     {
       "id": 564789,
       "league": "西甲",
       "leagueCode": "PD",
       "utcDate": "2026-12-20T17:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Getafe CF",
       "away": "Levante UD",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 1,
+      "awayScore": 0
     },
     {
       "id": 564790,
       "league": "西甲",
       "leagueCode": "PD",
       "utcDate": "2026-12-20T17:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Deportivo Alavés",
       "away": "Elche CF",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 2,
+      "awayScore": 0
     },
     {
       "id": 565893,
       "league": "德甲",
       "leagueCode": "BL1",
       "utcDate": "2026-12-20T18:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "FC Schalke 04",
       "away": "Borussia Mönchengladbach",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 2,
+      "awayScore": 1
     },
     {
       "id": 558483,
       "league": "意甲",
       "leagueCode": "SA",
       "utcDate": "2026-12-20T19:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Atalanta BC",
       "away": "SSC Napoli",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 2,
+      "awayScore": 2
     },
     {
       "id": 564796,
       "league": "西甲",
       "leagueCode": "PD",
       "utcDate": "2026-12-20T20:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "RC Deportivo La Coruña",
       "away": "Real Madrid CF",
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 0,
+      "awayScore": 3
     },
     {
       "id": 560701,
@@ -6645,6 +6271,116 @@
       "status": "TIMED",
       "home": "Athletic Club",
       "away": "Real Betis Balompié",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "id": 560702,
+      "league": "英超",
+      "leagueCode": "PL",
+      "utcDate": "2026-12-26T12:30:00Z",
+      "status": "TIMED",
+      "home": "Aston Villa FC",
+      "away": "Leeds United FC",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "id": 560705,
+      "league": "英超",
+      "leagueCode": "PL",
+      "utcDate": "2026-12-26T15:00:00Z",
+      "status": "TIMED",
+      "home": "Everton FC",
+      "away": "Sunderland AFC",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "id": 560708,
+      "league": "英超",
+      "leagueCode": "PL",
+      "utcDate": "2026-12-26T15:00:00Z",
+      "status": "TIMED",
+      "home": "Fulham FC",
+      "away": "Brighton & Hove Albion FC",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "id": 560709,
+      "league": "英超",
+      "leagueCode": "PL",
+      "utcDate": "2026-12-26T15:00:00Z",
+      "status": "TIMED",
+      "home": "Tottenham Hotspur FC",
+      "away": "AFC Bournemouth",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "id": 560711,
+      "league": "英超",
+      "leagueCode": "PL",
+      "utcDate": "2026-12-26T15:00:00Z",
+      "status": "TIMED",
+      "home": "Ipswich Town FC",
+      "away": "Brentford FC",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "id": 560710,
+      "league": "英超",
+      "leagueCode": "PL",
+      "utcDate": "2026-12-26T17:30:00Z",
+      "status": "TIMED",
+      "home": "Hull City AFC",
+      "away": "Liverpool FC",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "id": 560707,
+      "league": "英超",
+      "leagueCode": "PL",
+      "utcDate": "2026-12-26T20:00:00Z",
+      "status": "TIMED",
+      "home": "Newcastle United FC",
+      "away": "Manchester City FC",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "id": 560706,
+      "league": "英超",
+      "leagueCode": "PL",
+      "utcDate": "2026-12-27T14:00:00Z",
+      "status": "TIMED",
+      "home": "Coventry City FC",
+      "away": "Chelsea FC",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "id": 560703,
+      "league": "英超",
+      "leagueCode": "PL",
+      "utcDate": "2026-12-27T16:30:00Z",
+      "status": "TIMED",
+      "home": "Manchester United FC",
+      "away": "Nottingham Forest FC",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "id": 560704,
+      "league": "英超",
+      "leagueCode": "PL",
+      "utcDate": "2026-12-27T19:00:00Z",
+      "status": "TIMED",
+      "home": "Crystal Palace FC",
+      "away": "Arsenal FC",
       "homeScore": null,
       "awayScore": null
     }
